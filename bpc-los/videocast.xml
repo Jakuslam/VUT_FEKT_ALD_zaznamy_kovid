@@ -1,0 +1,756 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Logické obvody a systémy (BPC-LOS 20/21/22Z) videocast</title>
+		<link>https://www.vut.cz/studenti/predmety/detail/242204</link>
+		<language>cs</language>
+		<copyright>&#169; 2021 Ústav automatizace a měřicí techniky, FEKT, Vysoké učení technické v Brně</copyright>
+		<itunes:author>Ing. Petr Petyovský, Ph.D., VUT v Brně</itunes:author>
+		<description>
+			Videocast přednášek a cvičení pro potřeby studentů kurzu: Logické obvody a systémy, na VUT v Brně v zimním semestru 2020/2021 a 2021/2022
+		</description>
+		<itunes:type>serial</itunes:type>
+		<itunes:owner>
+			<itunes:name>Petr Petyovský</itunes:name>
+			<itunes:email>petyovsky@vut.cz</itunes:email>
+		</itunes:owner>
+
+		<image>
+			<url>https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/bpc-los_maskot_moose880x880.jpg</url>
+		</image>
+		<itunes:image 
+			href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/bpc-los_maskot_moose880x880.jpg"
+		/>
+
+		<category>Education</category>
+		<itunes:category text="Education">
+			<itunes:category text="Courses" />
+		</itunes:category>
+		<itunes:explicit>false</itunes:explicit>
+
+		<itunes:new-feed-url>https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videocast.xml</itunes:new-feed-url>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>1</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Přednáška č.1</title>
+			<itunes:title>Přednáška č.1</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla první oficiální online přednáška o délce cca. 2h. Témata přednášky: <i>Organizace výuky, dvoustavové signály, rozdělení log. obvodů (komb., sekv.), matematická logika, logická funkce, booleova algebra, axiomy a pravidla booleovy algebry, úplně a neúplně zadaná funkce, pravdivostní tabulka, algebraické výrazy (term, minterm, maxterm), Součtový tvar UDNF, Součinový tvar UKNF, minimalizace log. funkcí (MDNF, MKNF), úprava na členy NAND a NOR, karnaughova mapa základ</i>.</p><p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2020/bpc-los_2020_01.pdf">stažení zde</a>.</p><p>Videocast přednášky č.1 není dostupný, výuka probíhala běžnou prezenční formou.</p>]]>
+			</description>
+			<enclosure
+				length="1356796"
+				type="application/pdf"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2020/bpc-los_2020_01.pdf"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/keynotes/bpc-los_01.pdf</guid>
+			<pubDate>Mon, 21 Sep 2020 09:00:00 +0100</pubDate>
+			<itunes:duration>00:01:35</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>2</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Cvičení č.1</title>
+			<itunes:title>Cvičení č.1</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo první (testovací) streamované laboratorní cvičení o délce cca. 180 minut. Smyslem tohoto prvního online cvičení bylo ověřit funkčnost zvolené prezentační technologie (M$ Teams), seznámit s ní studenty. Hlavním úkolem cvičení bylo počítat u tabule numerické příklady věnované tématům: <i>Minimalizace kombinačních obvodů, Booleova algebra, Karnaughova mapa</i>.</p><p>Podklady ke cvičení jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/papers/boolova_algebra_log_sys_tahak.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="580348864"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_cviceni_01_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_cviceni_01_videocast_h264.mp4</guid>
+			<pubDate>Wed, 30 Sep 2020 14:00:00 +0100</pubDate>
+			<itunes:duration>02:21:35</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>3</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Přednáška č.2</title>
+			<itunes:title>Přednáška č.2</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla druhá oficiální online přednáška o délce cca. 2h. Témata přednášky: <i>Karnaughovy mapy pro více proměnných, přechodné děje v kombinačních obvodech, dalších základní funkční bloky v komb. obvodů, varianty číslicové sčítačky, knihovna obvodů pro kombinační logiku</i>.</p><p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2020/bpc-los_2020_02.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="113503399"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_prednaska_02_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_prednaska_02_videocast_h264.mp4</guid>
+			<pubDate>Mon, 5 Oct 2020 09:00:00 +0100</pubDate>
+			<itunes:duration>01:55:36</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>4</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Cvičení č.2</title>
+			<itunes:title>Cvičení č.2</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo druhé streamované laboratorní cvičení o délce cca. 180 minut. Hlavním úkolem cvičení bylo počítat u tabule numerické příklady věnované tématům: <i>Výpočet hazardu pomocí mapy a bool algebry, Stavební prvky kombinačních obvodů, multiplexor, demultiplexor, binární dekodér, kodér, prioritní kodér, sčítačka, odčítačka</i>.</p><p>Podklady ke cvičení jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/papers/boolova_algebra_log_sys_tahak.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="612787091"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_cviceni_02_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_cviceni_02_videocast_h264.mp4</guid>
+			<pubDate>Wed, 7 Oct 2020 14:00:00 +0100</pubDate>
+			<itunes:duration>02:27:50</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>5</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Přednáška č.3</title>
+			<itunes:title>Přednáška č.3</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla třetí oficiální online přednáška o délce cca. 2h. Témata přednášky: <i>Programovatelné logické obvody, úvod do jazyka VHDL (základní konstrukce, <tt>ENTITY</tt>, <tt>PORT</tt>, <tt>ARCHITECTURE</tt>, identifikátory, literály, komentáře). Příklad jednoduchého kombinačního obvodu ve VHDL: (<tt>LIBRARY</tt>, <tt>USE</tt>, <tt>BEGIN</tt>, <tt>END</tt>, <tt>IN</tt>, <tt>IS</tt>, <tt>OUT</tt>, <tt>INOUT</tt>, <tt>BUFFER</tt>), 9. úrovňová logika, Styly jazyka VHDL (<tt>Behavioral</tt>, <tt> Dataflow</tt>, <tt> Structural</tt>), datové objekty, přiřazení signálů (odložené, bezprostřední)</i>.</p><p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2020/bpc-los_2020_03.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="118475406"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_prednaska_03_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_prednaska_03_videocast_h264.mp4</guid>
+			<pubDate>Mon, 12 Oct 2020 09:00:00 +0100</pubDate>
+			<itunes:duration>01:38:25</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>6</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Cvičení č.3</title>
+			<itunes:title>Cvičení č.3</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo třetí streamované laboratorní cvičení o délce cca. 180 minut. Hlavním úkolem cvičení bylo zadání <b>laboratorní úlohy č.1</b> věnované tématu: <i>Základní logická hradla, Booleova algebra, De Morganovy zákony</i>. Vysvětlili jsme si, jak budeme tyto laboratorní úlohy zpracovávat, představili jsme si prostředí <a href="https://edaplayground.com/x/qMcy" target="_blank">edaplayground</a> ve kterém budeme po dobu online výuky jednotlivé úlohy realizovat.</p><p>Podklady ke cvičení jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/assignments/2020/bpc-los_2020_lab01.zip">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="237748018"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_cviceni_03_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_cviceni_03_videocast_h264.mp4</guid>
+			<pubDate>Wed, 14 Oct 2020 14:00:00 +0100</pubDate>
+			<itunes:duration>01:58:15</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>7</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Přednáška č.4</title>
+			<itunes:title>Přednáška č.4</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla čtvrtá oficiální online přednáška o délce cca. 2h. Témata přednášky: <i>Datové typy jazyka VHDL, operátory jazyka VHDL, souběžné příkazy, podmíněné přiřazení v jazyce VHDL:</i> (<tt>ABS</tt>, <tt>ARRAY</tt>, <tt>CONSTANT</tt>, <tt>DOWNTO</tt>, <tt>TO</tt>, <tt>WHEN</tt>, <tt>ELSE</tt>, <tt>MOD</tt>, <tt>REM</tt>, <tt>RANGE</tt>, <tt>ROL</tt>, <tt>ROR</tt>, <tt>SLA</tt>, <tt>SLL</tt>, <tt>SRA</tt>, <tt>SIGNAL</tt>, <tt>SUBTYPE</tt>, <tt>TYPE</tt>, <tt>VARIABLE</tt>).</p><p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2020/bpc-los_2020_04.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="126749334"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_prednaska_04_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_prednaska_04_videocast_h264.mp4</guid>
+			<pubDate>Mon, 19 Oct 2020 09:00:00 +0100</pubDate>
+			<itunes:duration>01:41:26</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>8</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Cvičení č.4</title>
+			<itunes:title>Cvičení č.4</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo čtvrté streamované laboratorní cvičení o délce cca. 180 minut. Hlavním úkolem cvičení bylo zadání <b>laboratorní úlohy č.2</b> věnované tématu: <i>Návrh základních kombinačních obvodů: dekodér, enkodér, multiplexor, demultiplexor</i>. Vysvětlili jsme si, jak budeme jednotlivé laboratorní úlohy odevzdávat do eLearningu a ukázali jsme si zadání nových úkolů laboratorní úlohy č.2 v prostředí edaplayground.</p><p>Podklady ke cvičení jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/assignments/2020/bpc-los_2020_lab02.zip">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="116694635"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_cviceni_04_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_cviceni_04_videocast_h264.mp4</guid>
+			<pubDate>Wed, 21 Oct 2020 14:00:00 +0100</pubDate>
+			<itunes:duration>01:21:32</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>9</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Přednáška č.5</title>
+			<itunes:title>Přednáška č.5</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla pátá oficiální online přednáška o délce cca. 2h. Témata přednášky: <i>Datové objekty jazyka VHDL, atributy, konverze typů, fyzikální datový typ, datový typ záznam, příkaz alias, souběžné příkazy, výběrové přiřazení:</i> (<tt>ALIAS</tt>, <tt>ATTRIBUTE</tt>, <tt>RECORD</tt>, <tt>SELECT</tt>, <tt>UNITS</tt>, <tt>WITH</tt>).</p><p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2020/bpc-los_2020_05.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="103399074"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_prednaska_05_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_prednaska_05_videocast_h264.mp4</guid>
+			<pubDate>Mon, 26 Oct 2020 09:00:00 +0100</pubDate>
+			<itunes:duration>01:42:04</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>10</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Cvičení č.5</title>
+			<itunes:title>Cvičení č.5</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo páté streamované laboratorní cvičení o délce cca. 180 minut. Hlavním úkolem cvičení bylo zadání <b>laboratorní úlohy č.3</b> věnované tématu: <i>Návrh dekodéru BCD kódu na 7-segmentový displej, kombinační logika</i>. Vysvětlili jsme si, jak budeme hodnotit jednotlivé laboratorní úlohy odevzdané do eLearningu a upozornili jsme na další "zákeřnosti" systému Moodle, které jsme mezitím objevili. Ukázali jsme si zadání nových úkolů laboratorní úlohy č.3 v prostředí edaplayground.</p><p>Podklady ke cvičení jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/assignments/2020/bpc-los_2020_lab03.zip">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="120132674"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_cviceni_05_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_cviceni_05_videocast_h264.mp4</guid>
+			<pubDate>Fri, 30 Oct 2020 08:00:00 +0100</pubDate>
+			<itunes:duration>01:17:18</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>11</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Přednáška č.6</title>
+			<itunes:title>Přednáška č.6</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla šestá oficiální online přednáška o délce cca. 2h. Témata přednášky: <i>Další styly popisu těla architektury, hierarchické možnosti popisu architektury. Strukturální popis ve VHDL </i>(<tt>COMPONENT</tt>, <tt>GENERIC</tt>, <tt>PORT MAP</tt>, <tt>GENERIC MAP</tt>)<i>. Opakované vkládání již definovaných entit. Rozdělení popisu na více souborů. Prostředky jazyka VHDL pro úsporný zápis kódu. Cyklus </i><tt>FOR</tt><i> v souvislosti s příkazy </i>(<tt>FOR</tt>&nbsp;<tt>GENERATE</tt>, <tt>IF</tt>&nbsp;<tt>GENERATE</tt>). <i>Úvod do simulace pomocí zkušebních jednotek</i>.</p><p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2020/bpc-los_2020_06.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="123694310"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_prednaska_06_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_prednaska_06_videocast_h264.mp4</guid>
+			<pubDate>Mon, 2 Nov 2020 09:00:00 +0100</pubDate>
+			<itunes:duration>01:45:24</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>12</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Cvičení č.6</title>
+			<itunes:title>Cvičení č.6</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo šesté streamované laboratorní cvičení o délce cca. 180 minut. Hlavním úkolem cvičení bylo zadání <b>laboratorní úlohy č.4</b> věnované tématu: <i>Návrh číslicového komparátoru, návrh základních aritmetických operací, kombinační logika, strukturální popis</i>. Probrali jsme problémy řešení úkolů laboratorní úlohy č.3 v prostředí edaplayground.</p><p>Podklady ke cvičení jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/assignments/2020/bpc-los_2020_lab04.zip">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="123347560"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_cviceni_06_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_cviceni_06_videocast_h264.mp4</guid>
+			<pubDate>Wed, 4 Nov 2020 14:00:00 +0100</pubDate>
+			<itunes:duration>01:25:33</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>13</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Přednáška č.7</title>
+			<itunes:title>Přednáška č.7</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla sedmá oficiální online přednáška o délce cca. 2h. Témata přednášky: <i>Vnitřní schéma log. obvodů, sekvenční logické obvody, základní prvky a konstrukce sekvenčních obvodů, asynchronní a synchronní klopné obvody, hladinové a hranové klopné obvody</i>.</p><p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2020/bpc-los_2020_07.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="101238064"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_prednaska_07_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_prednaska_07_videocast_h264.mp4</guid>
+			<pubDate>Mon, 9 Nov 2020 09:00:00 +0100</pubDate>
+			<itunes:duration>01:44:28</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>14</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Cvičení č.7</title>
+			<itunes:title>Cvičení č.7</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo sedmé streamované laboratorní cvičení o délce cca. 180 minut. Hlavním úkolem cvičení bylo počítat u tabule numerické příklady věnované tématům: <i>Úvod do klopných obvodů - odvození funkce RS, hladinových KO: (RS, D), hranových KO: (D, JK, T). Návrh sekvenčních obvodů, příklad na binární čítač s úplným a neúplným cyklem</i>.</p><p>Podklady ke cvičení jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/papers/boolova_algebra_log_sys_tahak.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="625767849"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_cviceni_07_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_cviceni_07_videocast_h264.mp4</guid>
+			<pubDate>Wed, 11 Nov 2020 14:00:00 +0100</pubDate>
+			<itunes:duration>02:31:42</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>15</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Přednáška č.8</title>
+			<itunes:title>Přednáška č.8</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla osmá oficiální online přednáška o délce cca. 2h. Témata přednášky: <i>Metastabilita v hladinových a hranových klopných obvodech, popis sekvenčních obvodů ve VHDL, VHDL jazykové konstrukce:</i> (<tt>PROCESS</tt>, <tt>IF-ELSIF-ELSE</tt>, <tt>CASE-WHEN</tt>)<i>, funkce, definice uživatelských knihovních balíků, přímé vkládání entit</i>.</p><p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2020/bpc-los_2020_08.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="141704684"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_prednaska_08_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_prednaska_08_videocast_h264.mp4</guid>
+			<pubDate>Mon, 16 Nov 2020 09:00:00 +0100</pubDate>
+			<itunes:duration>01:54:39</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>16</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Cvičení č.8</title>
+			<itunes:title>Cvičení č.8</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo osmé streamované laboratorní cvičení o délce cca. 180 minut. Hlavním úkolem cvičení bylo počítat u tabule numerické příklady věnované tématům: <i>Dokončení příkladu: binární čítač s neúplným cyklem, odvození excitačních tabulek pro KO: (D, JK, T), Mooreův a Mealyho konečný stavový automat, příklad návrhu</i>.</p><p>Podklady ke cvičení jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/papers/boolova_algebra_log_sys_tahak.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="712635753"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_cviceni_08_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_cviceni_08_videocast_h264.mp4</guid>
+			<pubDate>Wed, 18 Nov 2020 14:00:00 +0100</pubDate>
+			<itunes:duration>02:38:27</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>17</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Přednáška č.9</title>
+			<itunes:title>Přednáška č.9</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla devátá oficiální online přednáška o délce cca. 2h. Témata přednášky: <i>Posuvné registry, LFSR - posuvné registry se zpětnou vazbou, binární čítače (asynchronní a synchronní), implementace sekvenčních obvodů pomocí konstrukcí jazyka VHDL, specializované čítače</i>.</p><p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2020/bpc-los_2020_09.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="131108502"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_prednaska_09_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_prednaska_09_videocast_h264.mp4</guid>
+			<pubDate>Mon, 23 Nov 2020 09:00:00 +0100</pubDate>
+			<itunes:duration>01:51:10</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>18</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Cvičení č.9</title>
+			<itunes:title>Cvičení č.9</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo deváté streamované laboratorní cvičení o délce cca. 180 minut. Hlavním úkolem cvičení bylo zadání <b>laboratorní úlohy č.5</b> věnované tématu: <i>Sekvenční obvody, Johnsonův čítač použití komponent, použití funkcí realizace hry elektronická kostka, LFSR</i>. Probrali jsme problémy řešení úkolů laboratorní úlohy č.4 v prostředí edaplayground.</p><p>Podklady ke cvičení jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/assignments/2020/bpc-los_2020_lab05.zip">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="165120668"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_cviceni_09_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_cviceni_09_videocast_h264.mp4</guid>
+			<pubDate>Wed, 25 Nov 2020 14:00:00 +0100</pubDate>
+			<itunes:duration>01:45:45</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>19</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Přednáška č.10</title>
+			<itunes:title>Přednáška č.10</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla desátá oficiální online přednáška o délce cca. 2h. Témata přednášky: <i>čítače, vstup-výstupní buňka, třístavové signály, sběrnice, simulace kombinačních a sekvenčních obvodů v jazyku VHDL.</i></p><p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2020/bpc-los_2020_10.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="142779586"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_prednaska_10_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_prednaska_10_videocast_h264.mp4</guid>
+			<pubDate>Mon, 30 Nov 2020 09:00:00 +0100</pubDate>
+			<itunes:duration>01:54:01</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>20</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Cvičení č.10</title>
+			<itunes:title>Cvičení č.10</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo desáté streamované laboratorní cvičení o délce cca. 180 minut. Hlavním úkolem cvičení bylo zadání <b>laboratorní úlohy č.6</b> věnované tématu: <i>Sekvenční obvody, Sekvenční logika – návrh asynchronních a synchronních binárních čítačů, výhody a nevýhody, využití</i>. Probrali jsme problémy řešení úkolů laboratorní úlohy č.5 v prostředí edaplayground.</p><p>Podklady ke cvičení jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/assignments/2020/bpc-los_2020_lab06.zip">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="114925944"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_cviceni_10_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_cviceni_10_videocast_h264.mp4</guid>
+			<pubDate>Wed, 2 Dec 2020 14:00:00 +0100</pubDate>
+			<itunes:duration>01:19:36</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>21</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Přednáška č.11</title>
+			<itunes:title>Přednáška č.11</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla jedenáctá oficiální online přednáška o délce cca. 2h. Témata přednášky: <i>Konečné stavové automaty - teorie, Mooreho, Mealyho a autonomní konečný stavový automat, popisy konečných stavových automatů v jazyce VHDL.</i></p><p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2020/bpc-los_2020_11.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="125389889"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_prednaska_11_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_prednaska_11_videocast_h264.mp4</guid>
+			<pubDate>Mon, 7 Dec 2020 09:00:00 +0100</pubDate>
+			<itunes:duration>01:51:26</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>22</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Cvičení č.11</title>
+			<itunes:title>Cvičení č.11</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo jedenácté streamované laboratorní cvičení o délce cca. 180 minut. Hlavním úkolem cvičení bylo zadání <b>laboratorní úlohy č.7</b> věnované tématu: <i>Návrh n-bitového pulsně šířkového modulátoru, návrh sekvenčního obvodu, pulsně šířková modulace</i>. Probrali jsme problémy řešení úkolů laboratorní úlohy č.6 v prostředí edaplayground.</p><p>Podklady ke cvičení jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/assignments/2020/bpc-los_2020_lab07.zip">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="116811476"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_cviceni_11_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_cviceni_11_videocast_h264.mp4</guid>
+			<pubDate>Wed, 9 Dec 2020 14:00:00 +0100</pubDate>
+			<itunes:duration>01:20:46</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>23</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Přednáška č.12</title>
+			<itunes:title>Přednáška č.12</itunes:title>
+			<description>
+				<![CDATA[<p>Z důvodů nedostatku času vlivem volných dnů v semestru byla dvanáctá oficiální online přednáška zrušena. Témata přednášky: <i>Převody mezi Moore a Mealyho konečnými stavovými automaty, ekvivalence vnitřních stavů sekvenčních automatů, příklady převodů.</i> Témata této přednášky, nebudou tentokrát součástí závěrečné zkoušky kurzu.</p><p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2020/bpc-los_2020_12.pdf">stažení zde</a>.</p><p>Videocast přednášky č.12 není dostupný, výuka byla zrušena.</p>]]>
+			</description>
+			<enclosure
+				length="3700603"
+				type="application/pdf"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2020/bpc-los_2020_12.pdf"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/keynotes/bpc-los_12.pdf</guid>
+			<pubDate>Fri, 11 Dec 2020 09:00:00 +0100</pubDate>
+			<itunes:duration>00:01:35</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>24</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Přednáška č.13</title>
+			<itunes:title>Přednáška č.13</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla třináctá poslední online přednáška o délce cca. 2h. Témata přednášky: <i>Konečné stavové automaty - dokončení, Mooreho, Mealyho a pipelined Mealyho konečný stavový automat, kódování vnitřních stavů konečných stavových automatů. Uzavření problematiky a informace o zkoušce kurzu.</i></p><p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2020/bpc-los_2020_13.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure
+				length="142384937"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_prednaska_13_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_prednaska_13_videocast_h264.mp4</guid>
+			<pubDate>Mon, 14 Dec 2020 09:00:00 +0100</pubDate>
+			<itunes:duration>01:55:07</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>25</itunes:episode>
+			<itunes:season>1</itunes:season>
+			<title>Cvičení č.13</title>
+			<itunes:title>Cvičení č.13</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo třinácté poslední streamované laboratorní cvičení o délce cca. 180 minut. Hlavním úkolem cvičení bylo počítat u tabule numerické příklady věnované tématu: <i>Mealyho konečný stavový automat - realizujicí detektor bitového vzoru v serializovaných datech, příklad návrhu tohoto konečného stavového automatu pomocí diskrétních součastek a také pomocí strukturního a behaviorálního zápisu v jazyce VHDL</i>.</p><p>Podklady ke cvičení jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/papers/boolova_algebra_log_sys_tahak.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="543375489"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2020/bpc-los_2020_cviceni_13_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_cviceni_13_videocast_h264.mp4</guid>
+			<pubDate>Wed, 16 Dec 2020 14:00:00 +0100</pubDate>
+			<itunes:duration>02:19:15</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>1</itunes:episode>
+			<itunes:season>2</itunes:season>
+			<title>Přednáška č.1</title>
+			<itunes:title>Přednáška č.1</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla první přednáška kurzu v semestru 2021/2022 o délce cca. 2h. Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p><p>Témata přednášky: <i>Organizace výuky, dvoustavové signály, rozdělení log. obvodů (komb., sekv.), matematická logika, logická funkce, booleova algebra, axiomy a pravidla booleovy algebry, úplně a neúplně zadaná funkce, pravdivostní tabulka, algebraické výrazy (term, minterm, maxterm), Součtový tvar UDNF, Součinový tvar UKNF, minimalizace log. funkcí (MDNF, MKNF), úprava na členy NAND a NOR, karnaughova mapa základ</i>.</p><p>Aktualizované slidy pro semestr 2021/22 jsou dostupné ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2021/bpc-los_2021_01.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure
+				length="75780226"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2021/bpc-los_2021_prednaska_01_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/bpc-los_prednaska_01_videocast_h264.mp4</guid>
+			<pubDate>Mon, 20 Sep 2021 09:00:00 +0100</pubDate>
+			<itunes:duration>01:39:00</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>2</itunes:episode>
+			<itunes:season>2</itunes:season>
+			<title>Přednáška č.2</title>
+			<itunes:title>Přednáška č.2</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla druhá přednáška kurzu v semestru 2021/2022 o délce cca. 2h. Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p><p>Témata přednášky: <i>Karnaughovy mapy pro více proměnných, přechodné děje v kombinačních obvodech, dalších základní funkční bloky v komb. obvodů, varianty číslicové sčítačky, knihovna obvodů pro kombinační logiku</i>.</p><p>Slidy pro semestr 2021/22 jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2021/bpc-los_2021_02.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="71075101"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2021/bpc-los_2021_prednaska_02_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/2021/bpc-los_2021_prednaska_02_videocast_h264.mp4</guid>
+			<pubDate>Mon, 27 Sep 2021 09:00:00 +0100</pubDate>
+			<itunes:duration>01:37:27</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>3</itunes:episode>
+			<itunes:season>2</itunes:season>
+			<title>Přednáška č.3</title>
+			<itunes:title>Přednáška č.3</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla třetí přednáška kurzu v semestru 2021/2022 o délce cca. 2h. Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p><p>Témata přednášky: <i>Metoda minimalizace Quine-McCluskey, programovatelné logické obvody, návrhové systémy pro programovatelné log. obvody, úvod do jazyka VHDL (základní konstrukce, <tt>ENTITY</tt>, <tt>PORT</tt>, <tt>ARCHITECTURE</tt>, identifikátory, literály, komentáře). Příklad jednoduchého kombinačního obvodu ve VHDL: (<tt>LIBRARY</tt>, <tt>USE</tt>, <tt>ALL</tt>, <tt>BEGIN</tt>, <tt>END</tt>, <tt>IS</tt>, <tt>OF</tt>, <tt>IN</tt>, <tt>OUT</tt>, <tt>INOUT</tt>, <tt>BUFFER</tt>), 9. úrovňová logika, styly jazyka VHDL (<tt>Behavioral</tt>, <tt>Dataflow</tt>, <tt>Structural</tt>), datové objekty, operátor pro přiřazení (odložené, bezprostřední).</i></p><p>Slidy pro semestr 2021/22 jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2021/bpc-los_2021_03.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="93578780"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2021/bpc-los_2021_prednaska_03_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-los/videos/2021/bpc-los_2021_prednaska_03_videocast_h264.mp4</guid>
+			<pubDate>Mon, 4 Oct 2021 09:00:00 +0100</pubDate>
+			<itunes:duration>01:48:05</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>4</itunes:episode>
+			<itunes:season>2</itunes:season>
+			<title>Přednáška č.4</title>
+			<itunes:title>Přednáška č.4</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla čtvrtá přednáška kurzu v semestru 2021/2022 o délce cca. 2h. Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p><p>Témata přednášky: <i>Datové typy jazyka VHDL, skalární typy: výčet, celé číslo, číslo s řádovou čárkou, složený datový typ pole, operátory jazyka VHDL, poziční a vyjmenované přiřazení, souběžné příkazy, podmíněné přiřazení: (<tt>ABS</tt>, <tt>ARRAY</tt>, <tt>CONSTANT</tt>, <tt>DOWNTO</tt>, <tt>TO</tt>, <tt>WHEN</tt>, <tt>ELSE</tt>, <tt>MOD</tt>, <tt>REM</tt>, <tt>RANGE</tt>, <tt>ROL</tt>, <tt>ROR</tt>, <tt>SLA</tt>, <tt>SLL</tt>, <tt>SRA</tt>, <tt>SIGNAL</tt>, <tt>SUBTYPE</tt>, <tt>TYPE</tt>, <tt>VARIABLE</tt>)</i>.</p><p>Slidy pro semestr 2021/22 jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2021/bpc-los_2021_04.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="209613630"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2021/bpc-los_2021_prednaska_04_videocast_h264.mp4"
+			/>
+			<guid>bpc-los_2021_prednaska_04_videocast_h264.mp4</guid>
+			<pubDate>Mon, 11 Oct 2021 09:00:00 +0100</pubDate>
+			<itunes:duration>01:47:49</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>5</itunes:episode>
+			<itunes:season>2</itunes:season>
+			<title>Přednáška č.5</title>
+			<itunes:title>Přednáška č.5</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla pátá přednáška kurzu v semestru 2021/2022 o délce cca. 2h. Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p><p>Témata přednášky: <i>Datové objekty jazyka VHDL, atributy, konverze typů, balík <tt>numeric_std</tt>, fyzikální datový typ, datový typ záznam, příkaz alias, souběžné příkazy, výběrové přiřazení, příklady výsledku syntézy podmíněného a výběrového přiřazení: (<tt>ALIAS</tt>, <tt>ATTRIBUTE</tt>, <tt>RECORD</tt>, <tt>SELECT</tt>, <tt>UNITS</tt>, <tt>WITH</tt>)</i>.</p><p>Slidy pro semestr 2021/22 jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2021/bpc-los_2021_05.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="108233321"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2021/bpc-los_2021_prednaska_05_videocast_h264.mp4"
+			/>
+			<guid>bpc-los_2021_prednaska_05_videocast_h264.mp4</guid>
+			<pubDate>Mon, 18 Oct 2021 09:00:00 +0100</pubDate>
+			<itunes:duration>01:43:55</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>6</itunes:episode>
+			<itunes:season>2</itunes:season>
+			<title>Přednáška č.6</title>
+			<itunes:title>Přednáška č.6</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla šestá přednáška kurzu v semestru 2021/2022 o délce cca. 2h. Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p><p>Témata přednášky: <i>Další styly popisu těla architektury, hierarchické možnosti popisu architektury. Strukturální popis ve VHDL (<tt>COMPONENT</tt>, <tt>GENERIC</tt>, <tt>PORT MAP</tt>, <tt>GENERIC MAP</tt>). Opakované vkládání již definovaných entit. Rozdělení popisu do více zdrojových souborů. Prostředky jazyka VHDL pro úsporný zápis kódu. Cyklus <tt>FOR</tt> v souvislosti s příkazy (<tt>FOR</tt>&nbsp;<tt>GENERATE</tt>, <tt>IF</tt>&nbsp;<tt>GENERATE</tt>). Úvod do simulace pomocí zkušebních jednotek</i>.</p><p>Slidy pro semestr 2021/22 jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2021/bpc-los_2021_06.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="124083039"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2021/bpc-los_2021_prednaska_06_videocast_h264.mp4"
+			/>
+			<guid>bpc-los_2021_prednaska_06_videocast_h264.mp4</guid>
+			<pubDate>Mon, 25 Oct 2021 09:00:00 +0100</pubDate>
+			<itunes:duration>01:47:12</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>7</itunes:episode>
+			<itunes:season>2</itunes:season>
+			<title>Přednáška č.7</title>
+			<itunes:title>Přednáška č.7</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla sedmá přednáška kurzu v semestru 2021/2022 o délce cca. 2h. Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p><p>Témata přednášky: <i>Vnitřní schéma log. obvodů, sekvenční logické obvody, základní prvky a konstrukce sekvenčních obvodů, asynchronní a synchronní klopné obvody, hladinové a hranové klopné obvody</i>.</p><p>Rád bych touto cestou velmi nepoděkoval společnosti M$, za jejich mizerně otestovanou novou verzi aplikace Teams, která v polovině přednášky zhavarovala a přestala zaznamenávat zvuk i obraz z externí kamery. Kdybych s tím předem nepočítal a zvuk si nezaznamenával ještě záložním zpusobem, nebyl by dostupný z této přednášky žádný prezentovatelný záznam. Omlouvám se, že vydání tohoto videosouboru trvalo o něco déle, ale stálo mě následně docela dost času sesynchronizovat manuálně zvuk k původnímu obrazu.</p><p>Slidy pro semestr 2021/22 jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2021/bpc-los_2021_07.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="12240195"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2021/bpc-los_2021_prednaska_07_videocast_h264.mp4"
+			/>
+			<guid>bpc-los_2021_prednaska_07_videocast_h264.mp4</guid>
+			<pubDate>Mon, 1 Nov 2021 09:00:00 +0100</pubDate>
+			<itunes:duration>01:46:32</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>8</itunes:episode>
+			<itunes:season>2</itunes:season>
+			<title>Přednáška č.8</title>
+			<itunes:title>Přednáška č.8</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla osmá přednáška kurzu v semestru 2021/2022 o délce cca. 2h. Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p><p>Témata přednášky: <i>Metastabilita v hladinových a hranových klopných obvodech, popis sekvenčních obvodů ve VHDL, VHDL jazykové konstrukce:</i> (<tt>PROCESS</tt>, <tt>IF-ELSIF-ELSE</tt>, <tt>CASE-WHEN</tt>)<i>, funkce, definice uživatelských knihovních balíků, přímé vkládání entity</i>.</p><p>Slidy pro semestr 2021/22 jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2021/bpc-los_2021_08.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="123951555"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2021/bpc-los_2021_prednaska_08_videocast_h264.mp4"
+			/>
+			<guid>bpc-los_2021_prednaska_08_videocast_h264.mp4</guid>
+			<pubDate>Mon, 8 Nov 2021 09:00:00 +0100</pubDate>
+			<itunes:duration>01:39:30</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>9</itunes:episode>
+			<itunes:season>2</itunes:season>
+			<title>Přednáška č.9</title>
+			<itunes:title>Přednáška č.9</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla devátá přednáška kurzu v semestru 2021/2022 o délce cca. 2h. Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p><p>Témata přednášky: <i>Posuvné registry, příklady realizace posuvných registrů v jazyce VHDL, LFSR - posuvné registry se zpětnou vazbou, binární čítače (asynchronní a synchronní), implementace sekvenčních obvodů pomocí konstrukcí jazyka VHDL, specializované čítače, synchronní čítače v kaskádě</i>.</p><p>Slidy pro semestr 2021/22 jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2021/bpc-los_2021_09.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="135070117"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2021/bpc-los_2021_prednaska_09_videocast_h264.mp4"
+			/>
+			<guid>bpc-los_2021_prednaska_09_videocast_h264.mp4</guid>
+			<pubDate>Mon, 15 Nov 2021 09:00:00 +0100</pubDate>
+			<itunes:duration>01:48:27</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>10</itunes:episode>
+			<itunes:season>2</itunes:season>
+			<title>Přednáška č.10</title>
+			<itunes:title>Přednáška č.10</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla desátá přednáška kurzu v semestru 2021/2022 o délce cca. 2h. Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p><p>Témata přednášky: <i>čítače, vstup-výstupní buňka, třístavové signály, sběrnice, simulace kombinačních a sekvenčních obvodů v jazyce VHDL, čítač v Grayově kódu</i>.</p><p>Slidy pro semestr 2021/22 jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2021/bpc-los_2021_10.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="125063927"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2021/bpc-los_2021_prednaska_10_videocast_h264.mp4"
+			/>
+			<guid>bpc-los_2021_prednaska_10_videocast_h264.mp4</guid>
+			<pubDate>Mon, 22 Nov 2021 09:00:00 +0100</pubDate>
+			<itunes:duration>01:51:17</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>11</itunes:episode>
+			<itunes:season>2</itunes:season>
+			<title>Přednáška č.11</title>
+			<itunes:title>Přednáška č.11</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla jedenáctá přednáška kurzu v semestru 2021/2022 o délce cca. 2h. Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p><p>Témata přednášky: <i>Konečné stavové automaty - teorie, Mooreho, Mealyho a autonomní konečný stavový automat, popisy konečných stavových automatů v jazyce VHDL</i>.</p><p>Slidy pro semestr 2021/22 jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2021/bpc-los_2021_11.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="111476209"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2021/bpc-los_2021_prednaska_11_videocast_h264.mp4"
+			/>
+			<guid>bpc-los_2021_prednaska_11_videocast_h264.mp4</guid>
+			<pubDate>Mon, 29 Nov 2021 09:00:00 +0100</pubDate>
+			<itunes:duration>01:38:56</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>12</itunes:episode>
+			<itunes:season>2</itunes:season>
+			<title>Přednáška č.12</title>
+			<itunes:title>Přednáška č.12</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla dvanáctá přednáška kurzu v semestru 2021/2022 o délce cca. 2h. Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p><p>Témata přednášky: <i>Ekvivalence vnitřních stavů konečného stavového automatu, převody mezi Mealy and Moore konečnými stavovými automaty</i>.</p><p>Slidy pro semestr 2021/22 jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2021/bpc-los_2021_12.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="300299969"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2021/bpc-los_2021_prednaska_12_videocast_h264.mp4"
+			/>
+			<guid>bpc-los_2021_prednaska_12_videocast_h264.mp4</guid>
+			<pubDate>Mon, 6 Dec 2021 09:00:00 +0100</pubDate>
+			<itunes:duration>01:43:44</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>13</itunes:episode>
+			<itunes:season>2</itunes:season>
+			<title>Přednáška č.13</title>
+			<itunes:title>Přednáška č.13</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla závěrečná přednáška kurzu v semestru 2021/2022 o délce cca. 2h. Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p><p>Témata přednášky: <i>Konečné stavové automaty - dokončení, Mooreho, Mealyho a pipelined Mealyho konečný stavový automat, kódování vnitřních stavů konečných stavových automatů. Uzavření problematiky a informace o zkoušce kurzu</i>.</p><p>Slidy pro semestr 2021/22 jsou ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/keynotes/2021/bpc-los_2021_13.pdf">stažení zde</a>.</p>]]>
+			</description>
+			<enclosure 
+				length="77167492"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videos/2021/bpc-los_2021_prednaska_13_videocast_h264.mp4"
+			/>
+			<guid>bpc-los_2021_prednaska_13_videocast_h264.mp4</guid>
+			<pubDate>Mon, 13 Dec 2021 09:00:00 +0100</pubDate>
+			<itunes:duration>00:54:26</itunes:duration>
+		</item>
+
+	</channel>
+</rss>

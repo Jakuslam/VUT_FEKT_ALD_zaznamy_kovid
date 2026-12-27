@@ -20,12 +20,12 @@ Tento projekt je jednoduchá statická html stránka, která má sloužit pro le
 | Soubor | Popis |
 |---|---|
 | `index.html` | rozcestník mezi předměty |
-| `BPC-ALD.html` | záznamy BPC-ALD |
-| `BPC-LOS.html` | záznamy BPC-LOS |
-| `BPC-ALD.xml` | seznam videí BPC-ALD |
-| `BPC-LOS.xml` | seznam videí BPC-LOS |
+| `bpc-ald/BPC-ALD.html` | záznamy BPC-ALD |
+| `bpc-los/BPC-LOS.html` | záznamy BPC-LOS |
+| `bpc-ald/videocast.xml` | seznam videí BPC-ALD |
+| `bpc-los/videocast.xml` | seznam videí BPC-LOS |
 
-Každá stránka načítá seznam videí z XML souboru ve stejné složce. Formát je podcastové RSS, jeden `<item>` je jedno video.
+Každá stránka načítá seznam videí ze souboru `videocast.xml` ve stejné složce. Formát je podcastové RSS, jeden `<item>` je jedno video.
 
 Pro lokální spuštění je potřeba webový server (z `file://` prohlížeč načtení XML zablokuje), např. `py -m http.server 8000` a pak http://localhost:8000.
 

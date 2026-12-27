@@ -1,0 +1,878 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+	<channel>
+		<title>Algoritmy a datové struktury (BPC-ALD 21/22L) videocast</title>
+		<link>https://www.vut.cz/studenti/predmety/detail/242222</link>
+		<language>cs</language>
+		<copyright>&#169; 2022 Ústav automatizace a měřicí techniky, FEKT, Vysoké učení technické v Brně</copyright>
+		<itunes:author>Ing. Petr Petyovský, Ph.D., VUT v Brně</itunes:author>
+		<description>Videocast přednášek a cvičení pro potřeby studentů kurzu: Algoritmy a datové struktury, na VUT v Brně v letním semestru 2021/2022.</description>
+		<itunes:type>serial</itunes:type>
+		<itunes:owner>
+			<itunes:name>Petr Petyovský</itunes:name>
+			<itunes:email>petyovsky@vut.cz</itunes:email>
+		</itunes:owner>
+
+		<image>
+			<url>https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/bpc-ald_binary_palm_709x709_final.jpg</url>
+			<title>Algoritmy a datové struktury (BPC-ALD 21/22L) videocast</title>
+			<link>https://www.vut.cz/studenti/predmety/detail/242222</link>
+		</image>
+		<itunes:image
+			href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/bpc-ald_binary_palm_709x709_final.jpg"
+		/>
+
+		<category>Education</category>
+		<itunes:category text="Education">
+			<itunes:category text="Courses" />
+		</itunes:category>
+		<itunes:explicit>false</itunes:explicit>
+
+		<itunes:new-feed-url>https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videocast.xml</itunes:new-feed-url>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>1</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Přednáška #1</title>
+			<itunes:title>Přednáška #1</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla první online přednáška o délce cca. 2h. Témata přednášky: <i>Organizace výuky, motivace k problematice, pojem algoritmus, časová a paměťová složitost, signatura datového typu, návrh API datového typu pro práci se soubory, datový typ <tt>TVector</tt>, dynamická alokace paměti.</i></p>
+				<p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2021/bpc-ald_2021_01.pdf">stažení zde</a>.</p>
+				<p>Tabulka se srovnáním dob trvání základních strojových operací současných počítačů ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/papers/Operation_Costs_in_CPU_Clock_Cycles.pdf">stažení zde</a>.</p>
+				<p>Detailní dokument s popisem architektury pamětí současných počítačů ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/papers/What_Every_Programmer_Should_Know_About_Memory.pdf">stažení zde</a>.</p>
+				]]>
+			</description>
+			<enclosure
+				length="128920369"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_01_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_prednaska_01_videocast_h264.mp4</guid>
+			<pubDate>Mon, 8 Feb 2021 11:00:00 +0100</pubDate>
+			<itunes:duration>01:35:54</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>2</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Cvičení #1</title>
+			<itunes:title>Cvičení #1</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo první (testovací) streamované počítačové cvičení o délce cca. 180 minut. Smyslem tohoto prvního online cvičení bylo ověřit funkčnost zvolené prezentační technologie (M$ Teams), seznámit s ní studenty. Hlavním úkolem cvičení bylo počítat u tabule numerické příklady věnované tématům: <i>Vyjádření složitosti algoritmu, srovnání asymptotických odhadů složitosti algoritmů</i>. Dále jsme se věnovali prezentaci zadání úlohy pro počítačová cvičení #1 věnované implementaci funkcí abstraktního datového typu <tt>TVector</tt>, kterou mají studenti samostatně dokončit. </p>
+				<p>Podklady pro počítačová cvičení k tématu ADT TVector: <ul>
+				<li>Text zadání a online dokumentace zdrojových textů <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/doxygen/2021/cviceni_01/TVector/index.html" target="_blank">dostupná zde</a>. </li>
+				<li>Zdrojové texty programu ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/assignments/2021/bpc-ald_2021_cv01_adt_TVector_for_students.zip" target="_blank">stažení zde</a>. </li>
+				</ul></p>]]>
+			</description>
+			<enclosure
+				length="385327757"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_01_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_cviceni_01_videocast_h264.mp4</guid>
+			<pubDate>Mon, 8 Feb 2021 14:00:00 +0100</pubDate>
+			<itunes:duration>02:47:05</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>3</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Přednáška #2</title>
+			<itunes:title>Přednáška #2</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla druhá online přednáška o délce cca. 2h. Témata přednášky: <i>Těsný odhad asymptotické složitosti algoritmu. Pojmy: datová struktura, (kolekce / kontejner), lineární datová struktura (pole, jednosměrně vázaný seznam). Amortizace složitosti. Abstraktní datový typ, zápis syntaxe a sémantiky. ADT: Zásobník, implementace zásobníku pomocí: pole i jednosměrně vázaného seznamu. Návrhový vzor Iterátor. </i></p>
+				<p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2021/bpc-ald_2021_02.pdf">stažení zde</a>. </p>
+				]]>
+			</description>
+			<enclosure
+				length="135640240"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_02_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_prednaska_02_videocast_h264.mp4</guid>
+			<pubDate>Mon, 15 Feb 2021 11:00:00 +0100</pubDate>
+			<itunes:duration>01:52:04</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>4</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Cvičení #2</title>
+			<itunes:title>Cvičení #2</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo druhé streamované počítačové cvičení o délce cca. 180 minut. Smyslem tohoto online cvičení bylo odpovědět na dotazy ohledně správného řešení úkolů ze cvičení #1 (<tt>TVector</tt>). Dále jsme se věnovali rozboru zadání úlohy pro počítačová cvičení #2 věnované implementaci abstraktních datových typů <tt>TStack</tt> a <tt>TStackIterator</tt>, které mají studenti samostatně dokončit a to s využitím implementace zásobníku pomocí pole (<tt>TStack_array</tt>) a implementaci pomocí lineárního jednosměrně vázaného seznamu (<tt>TStack_list</tt>). </p>
+				<p>Podklady pro počítačová cvičení k tématu ADT TStack: <ul>
+				<li>Text zadání a online dokumentace zdrojových textů TStack_array <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/doxygen/2021/cviceni_02/TStack_array/index.html" target="_blank">dostupná zde</a>. </li>
+				<li>Text zadání a online dokumentace zdrojových textů TStack_list <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/doxygen/2021/cviceni_02/TStack_list/index.html" target="_blank">dostupná zde</a>. </li>
+				<li>Zdrojové texty programu ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/assignments/2021/bpc-ald_2021_cv02_adt_TStack_for_students.zip" target="_blank">stažení zde</a>. </li>
+				</ul></p>]]>
+			</description>
+			<enclosure
+				length="131442797"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_02_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_cviceni_02_videocast_h264.mp4</guid>
+			<pubDate>Mon, 15 Feb 2021 14:00:00 +0100</pubDate>
+			<itunes:duration>01:39:12</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>5</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Přednáška #3</title>
+			<itunes:title>Přednáška #3</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla třetí online přednáška o délce cca. 2h. Témata přednášky: <i>Pojmy: uspořádaná/neuspořádaná kontejner/kolekce. Popis a vlastnosti ADT: Fronta. Implementace fronty pomocí seznamu a kruhového pole. Algoritmy pro ADT využívající iterátorů. Modifikace ADT Fronta: Oboustranná fronta, Prioritní fronta. Pojem: Datový typ první kategorie. </i></p>
+				<p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2021/bpc-ald_2021_03.pdf">stažení zde</a>. </p>
+				]]>
+			</description>
+			<enclosure
+				length="124433026"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_03_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_prednaska_03_videocast_h264.mp4</guid>
+			<pubDate>Mon, 22 Feb 2021 11:00:00 +0100</pubDate>
+			<itunes:duration>01:50:00</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>6</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Cvičení #3</title>
+			<itunes:title>Cvičení #3</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo třetí streamované počítačové cvičení o délce cca. 180 minut. Smyslem tohoto online cvičení bylo odpovědět na dotazy ohledně správného řešení úkolů ze cvičení #2 (<tt>TStack</tt>). Dále jsme se věnovali rozboru zadání úlohy pro počítačová cvičení #3 věnované implementaci abstraktních datových typů <tt>TQueue</tt> a <tt>TQueueIterator</tt>, které mají studenti samostatně dokončit a to s využitím implementace pomocí lineárního jednosměrně vázaného seznamu (<tt>TQueue_list</tt>). </p>
+				<p>Podklady pro počítačová cvičení k tématu ADT TQueue_list: <ul>
+				<li>Text zadání a online dokumentace zdrojových textů TQueue_list <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/doxygen/2021/cviceni_03/TQueue_list/index.html" target="_blank">dostupná zde</a>. </li>
+				<li>Zdrojové texty programu ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/assignments/2021/bpc-ald_2021_cv03_adt_TQueue_for_students.zip" target="_blank">stažení zde</a>. </li>
+				</ul></p>]]>
+			</description>
+			<enclosure
+				length="165568726"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_03_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_cviceni_03_videocast_h264.mp4</guid>
+			<pubDate>Mon, 22 Feb 2021 14:00:00 +0100</pubDate>
+			<itunes:duration>01:21:10</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>7</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Přednáška #4</title>
+			<itunes:title>Přednáška #4</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla čtvrtá online přednáška o délce cca. 2h. Témata přednášky: <i>Popis a vlastnosti ADT: Prioritní Fronta. Pojmy: Uspořádané a setříděné kolekce. Nelineární datové struktury: graf, strom, vyvážený binární strom, halda. Implementace prioritní fronty pomocí haldy. Implementace iterátorů haldy pro prioritní frontu. Pojmy: stabilní / nestabilní prioritní fronta. </i></p>
+				<p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2021/bpc-ald_2021_04.pdf">stažení zde</a>. </p>
+				]]>
+			</description>
+			<enclosure
+				length="126420606"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_04_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_prednaska_04_videocast_h264.mp4</guid>
+			<pubDate>Mon, 1 Mar 2021 11:00:00 +0100</pubDate>
+			<itunes:duration>01:54:31</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>8</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Cvičení #4</title>
+			<itunes:title>Cvičení #4</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo čtvrté streamované počítačové cvičení o délce cca. 180 minut. Smyslem tohoto online cvičení bylo odpovědět na dotazy ohledně správného řešení úkolů ze cvičení #3 (<tt>TQueue_list</tt>). Dále jsme se věnovali rozboru zadání úlohy pro počítačová cvičení #4 věnované implementaci abstraktních datových typů <tt>TQueue</tt> a <tt>TQueueIterator</tt>, které mají studenti samostatně dokončit a to s využitím implementace pomocí kruhového pole (<tt>TQueue_array</tt>). </p>
+				<p>Podklady pro počítačová cvičení k tématu ADT TQueue_array: <ul>
+				<li>Text zadání a online dokumentace zdrojových textů TQueue_array <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/doxygen/2021/cviceni_04/TQueue_array/index.html" target="_blank">dostupná zde</a>. </li>
+				<li>Zdrojové texty programu ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/assignments/2021/bpc-ald_2021_cv04_adt_TQueue_for_students.zip" target="_blank">stažení zde</a>. </li>
+				</ul></p>]]>
+			</description>
+			<enclosure
+				length="206635816"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_04_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_cviceni_04_videocast_h264.mp4</guid>
+			<pubDate>Mon, 1 Mar 2021 14:00:00 +0100</pubDate>
+			<itunes:duration>01:48:44</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>9</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Přednáška #5</title>
+			<itunes:title>Přednáška #5</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla pátá online přednáška o délce cca. 2h. Témata přednášky: <i>Pojmy: ADT Množina: operace, vlastnosti. Typické aplikace pro ADT: Vektor, Fronta, Zásobník. Varianty zápisu matematických výrazů, vyčíslení matematických výrazů pomocí zásobníku. Úvod do třídicích algoritmů, pojem klíč pro třídění, vlastnosti třídicích metod, vnější a vnitřní třídění, třídění "in situ / in-place". Algoritmus přímého vkládání - (Insert Sort), odvození složitosti algoritmu. </i></p>
+				<p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2021/bpc-ald_2021_05.pdf">stažení zde</a>. </p>
+				]]>
+			</description>
+			<enclosure
+				length="119250017"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_05_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_prednaska_05_videocast_h264.mp4</guid>
+			<pubDate>Mon, 8 Mar 2021 11:00:00 +0100</pubDate>
+			<itunes:duration>01:46:51</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>10</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Cvičení #5</title>
+			<itunes:title>Cvičení #5</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo páté streamované počítačové cvičení o délce cca. 180 minut. Smyslem tohoto online cvičení bylo zadání a realizace testu #1. </p>
+				<p>Podklady pro vypracování tohoto cvičení nejsou z pochopitelných důvodů volně online dostupné. </p>]]>
+			</description>
+			<enclosure
+				length="42603868"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_05_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_cviceni_05_videocast_h264.mp4</guid>
+			<pubDate>Mon, 8 Mar 2021 14:00:00 +0100</pubDate>
+			<itunes:duration>00:03:37</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>11</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Přednáška #6</title>
+			<itunes:title>Přednáška #6</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla šestá online přednáška o délce cca. 2h. Témata přednášky: <i>Třídění přímou výměnou (Bubble Sort), modifikace algoritmu Bubble Sort, odvození složitosti algoritmu. Třídění přímým výběrem (Select Sort), odvození složitosti algoritmu. Pojem: přirozené algoritmy třídění. Zhodnocení čas. složitostí a vlastností přímých třídicích metod. Datový typ: Sortable TVector. </i></p>
+				<p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2021/bpc-ald_2021_06.pdf">stažení zde</a>. </p>
+				]]>
+			</description>
+			<enclosure
+				length="179452078"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_06_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_prednaska_06_videocast_h264.mp4</guid>
+			<pubDate>Mon, 15 Mar 2021 11:00:00 +0100</pubDate>
+			<itunes:duration>02:00:21</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>12</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Cvičení #6</title>
+			<itunes:title>Cvičení #6</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo šesté streamované počítačové cvičení o délce cca. 180 minut. Hlavním úkolem byl rozbor zadání úlohy pro počítačová cvičení #6 věnované implementaci přímých metod třídění dat: <i>Insert Sort</i>, <i>Select Sort</i>, <i>Bubble Sort</i>. Studenti mají samostatně dokončit realizaci programu tak, aby dosáhli pro zadané vstupní posloupnosti stejného počtu operací: <i>compare</i>, <i>move</i>, <i>swap</i>, které požaduje zadání pro korektní implementaci každé z třídicích metod. </p>
+				<p>Podklady pro počítačová cvičení k tématu ALG basic_sorts: <ul>
+				<li>Text zadání a online dokumentace zdrojových textů programu basic_sorts <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/doxygen/2021/cviceni_06/basic_sorts/index.html" target="_blank">dostupná zde</a>. </li>
+				<li>Zdrojové texty programu ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/assignments/2021/bpc-ald_2021_cv06_alg_basic_sorts_for_students.zip" target="_blank">stažení zde</a>. </li>
+				</ul></p>]]>
+			</description>
+			<enclosure
+				length="351752351"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_06_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_cviceni_06_videocast_h264.mp4</guid>
+			<pubDate>Mon, 15 Mar 2021 14:00:00 +0100</pubDate>
+			<itunes:duration>02:40:25</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>13</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Přednáška #7</title>
+			<itunes:title>Přednáška #7</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla sedmá online přednáška o délce cca. 2h. Témata přednášky: <i>Rekurzivní a iterativní algoritmus. Varianty rekurzivních algoritmů: přímá, nepřímá rekurze (rekurze s pomocnou funkcí), lineární, stromová. Využití rekurze pro výpočet Fibonacciho posloupnosti, Wildcard matching (zástupné symboly ?*). </i></p>
+				<p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2021/bpc-ald_2021_07.pdf">stažení zde</a>. </p>
+				]]>
+			</description>
+			<enclosure
+				length="131896778"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_07_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_prednaska_07_videocast_h264.mp4</guid>
+			<pubDate>Mon, 22 Mar 2021 11:00:00 +0100</pubDate>
+			<itunes:duration>01:53:37</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>14</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Cvičení #7</title>
+			<itunes:title>Cvičení #7</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo sedmé streamované počítačové cvičení o délce cca. 180 minut. Hlavním úkolem byl rozbor zadání úlohy pro počítačová cvičení #7 věnované dokončení implementace přímých metod třídění dat: <i>Bubble Sort s optimalizacemi a modifikace Shaker Sort</i>. Studenti mají samostatně dokončit realizaci programu tak, aby opět dosáhli pro zadané vstupní posloupnosti stejného počtu operací, které požaduje zadání pro korektní implementaci každé z třídicích metod. Dále jsme si v projektu: <i>basic_sorts_element_struct</i> vyzkoušeli aplikovat vytvořené třídicí metody na data obsahující složitější (kompozitní) elementy. </p>
+				<p>Podklady pro počítačová cvičení k tématu ALG basic_sorts2 a basic_sorts_element_struct: <ul>
+				<li>Text zadání a online dokumentace zdrojových textů programu basic_sorts2 <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/doxygen/2021/cviceni_07/basic_sorts/index.html" target="_blank">dostupná zde</a>. </li>
+				<li>Text zadání a online dokumentace zdrojových textů programu basic_sorts_element_struct <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/doxygen/2021/cviceni_07/basic_sorts_element_struct/index.html" target="_blank">dostupná zde</a>. </li>
+				<li>Zdrojové texty obou programů ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/assignments/2021/bpc-ald_2021_cv07_alg_basic_sorts_for_students.zip" target="_blank">stažení zde</a>. </li>
+				</ul></p>]]>
+			</description>
+			<enclosure
+				length="304001305"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_07_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_cviceni_07_videocast_h264.mp4</guid>
+			<pubDate>Mon, 22 Mar 2021 14:00:00 +0100</pubDate>
+			<itunes:duration>02:29:43</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>15</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Přednáška #8</title>
+			<itunes:title>Přednáška #8</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla osmá online přednáška o délce cca. 2h. Témata přednášky: <i>Účinnější metody vnitřního třídění: Shellovo třídění (Shell Sort), rychlé třídění výměnou (Quick Sort), odvození složitosti algoritmu. </i></p>
+				<p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2021/bpc-ald_2021_08.pdf">stažení zde</a>. </p>
+				]]>
+			</description>
+			<enclosure
+				length="149695949"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_08_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_prednaska_08_videocast_h264.mp4</guid>
+			<pubDate>Mon, 29 Mar 2021 11:00:00 +0100</pubDate>
+			<itunes:duration>02:06:42</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>16</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Cvičení #8</title>
+			<itunes:title>Cvičení #8</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo osmé streamované počítačové cvičení o délce cca. 180 minut. Hlavním úkolem byl rozbor zadání úlohy pro počítačová cvičení #8, která jsou věnována implementaci základních rekurzivních algoritmů: <i>generátor fibonacciho posloupnosti a porovnání (matching) řetězců z nichž jeden obsahuje žolíkové (wildcard) znaky</i>. Studenti mají samostatně dokončit realizaci programu tak, aby dosáhli pro zadané vstupy stejného počtu operací a shodný výstup, jenž požaduje zadání pro korektní implementaci každého algoritmu. </p>
+				<p>Podklady pro počítačová cvičení k tématu ALG jednoduché rekurzivní funkce: fibonacci a wildcard_match: <ul>
+				<li>Slidy s vysvětlením implementace ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2021/bpc-ald_2021_08_cviceni.pdf">stažení zde</a>. </li>
+				<li>Text zadání a online dokumentace zdrojových textů programu generátoru fibonacci posloupnosti <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/doxygen/2021/cviceni_08/fibonacci/index.html" target="_blank">dostupná zde</a>. </li>
+				<li>Text zadání a online dokumentace zdrojových textů programu pro porovnání řetězců wildcard_match <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/doxygen/2021/cviceni_08/wildcard_match/index.html" target="_blank">dostupná zde</a>. </li>
+				<li>Zdrojové texty obou programů ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/assignments/2021/bpc-ald_2021_cv08_alg_simple_recursions_for_students.zip" target="_blank">stažení zde</a>. </li>
+				</ul></p>]]>
+			</description>
+			<enclosure
+				length="430056295"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_08_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_cviceni_08_videocast_h264.mp4</guid>
+			<pubDate>Mon, 29 Mar 2021 14:00:00 +0100</pubDate>
+			<itunes:duration>02:48:39</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>17</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Přednáška #9</title>
+			<itunes:title>Přednáška #9</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla devátá online přednáška o délce cca. 2h. Témata přednášky: <i>Účinnější metody vnitřního třídění 2: Třídění pomocí haldy (Heap Sort), odvození složitosti algoritmu, třídění pomocí slučování (Merge Sort), odvození složitosti a vlastností metody, shrnutí vlastností účinnějších metod vnitřního třídění. </i></p>
+				<p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2021/bpc-ald_2021_09.pdf">stažení zde</a>. </p>
+				]]>
+			</description>
+			<enclosure
+				length="123821246"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_09_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_prednaska_09_videocast_h264.mp4</guid>
+			<pubDate>Mon, 12 Apr 2021 11:00:00 +0100</pubDate>
+			<itunes:duration>01:55:03</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>18</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Cvičení #9</title>
+			<itunes:title>Cvičení #9</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo deváté streamované počítačové cvičení o délce cca. 180 minut. Hlavním úkolem byl rozbor zadání úlohy pro počítačová cvičení #9 věnované implementaci účinnějším algoritmům třídění: <i>Shell Sort (využívající Hibbardovu posloupnost), Quick Sort (s volbou prostředního prvku jako pivota) a Quick Sort s pomocným datovým typem TSpan. Vysvětlili jsme si důvody neoptimální práce jazyka C s hodnotami předanými přes ukazatele a také, jak tuto skutečnost vyřešit, pomocí zápisu nového klíčového slova: <tt>restrict</tt></i>. Studenti mají za úkol samostatně dokončit všechny úlohy tak, aby dosáhli pro zadané vstupní posloupnosti stejného počtu operací, které požaduje zadání pro korektní implementaci každého algoritmu. </p>
+				<p>Podklady pro počítačová cvičení k programům implementujícím účinnější algoritmy třídění: advanced_sorts a advanced_sorts_with_span: <ul>
+				<li>Slidy s vysvětlením implementace ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2021/bpc-ald_2021_09_cviceni.pdf">stažení zde</a>. </li>
+				<li>Text zadání a online dokumentace zdrojových textů programu advanced_sorts <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/doxygen/2021/cviceni_09/advanced_sorts/index.html" target="_blank">dostupná zde</a>. </li>
+				<li>Text zadání a online dokumentace zdrojových textů programu advanced_sorts_with_span <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/doxygen/2021/cviceni_09/advanced_sorts_with_span/index.html" target="_blank">dostupná zde</a>. </li>
+				<li>Zdrojové texty obou programů ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/assignments/2021/bpc-ald_2021_cv09_alg_advanced_sorts_for_students.zip" target="_blank">stažení zde</a>. </li>
+				</ul></p>]]>
+			</description>
+			<enclosure
+				length="357301869"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_09_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_cviceni_09_videocast_h264.mp4</guid>
+			<pubDate>Mon, 12 Apr 2021 14:00:00 +0100</pubDate>
+			<itunes:duration>02:45:19</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>19</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Přednáška #10</title>
+			<itunes:title>Přednáška #10</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla desátá online přednáška o délce cca. 2h. Témata přednášky: <i>Vyhledávání v lineární datové struktuře. Binární vyhledávání v poli, složitost algoritmu vyhledávání. Binární vyhledávací stromy, určení složitosti algoritmu. AVL Stromy</i>. </p>
+				<p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2021/bpc-ald_2021_10.pdf">stažení zde</a>. </p>
+				]]>
+			</description>
+			<enclosure
+				length="128490997"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_10_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_prednaska_10_videocast_h264.mp4</guid>
+			<pubDate>Mon, 19 Apr 2021 11:00:00 +0100</pubDate>
+			<itunes:duration>01:54:11</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>20</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Cvičení #10</title>
+			<itunes:title>Cvičení #10</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo desáté streamované počítačové cvičení o délce cca. 180 minut. Hlavním úkolem byl rozbor zadání úlohy pro počítačová cvičení #10 věnované implementaci výkonnějších algoritmů třídění: <i>Heap Sort (využívající poziční, případně iterátorové API fazety THeap), Merge Sort (využívající přímo API typu TVector, případně API fazety TSpan)</i>. Studenti mají za úkol samostatně dokončit všechny úlohy tak, aby dosáhli pro zadané vstupní posloupnosti stejného počtu operací, které požaduje zadání pro korektní implementaci každého algoritmu. Dále jsme diskutovali dárek od Ing. M.Richtera, Ph.D. - vizualizace průběhů třídění všech námi realizovaných třídicích metod. </p>
+				<p>Podklady pro počítačová cvičení k programu implementujícím výkonnější algoritmy třídění: powerful_sorts: <ul>
+				<li>Slidy s vysvětlením implementace ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2021/bpc-ald_2021_10_cviceni.pdf">stažení zde</a>. </li>
+				<li>Text zadání a online dokumentace zdrojových textů programu powerful_sorts <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/doxygen/2021/cviceni_10/powerful_sorts/index.html" target="_blank">dostupná zde</a>. </li>
+				<li>Zdrojové texty programu ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/assignments/2021/bpc-ald_2021_cv10_alg_powerful_sorts_for_students.zip" target="_blank">stažení zde</a>. </li>
+				</ul></p>
+				<p>Demonstrační videosoubory, které vizualizují průběhy třídění všech námi realizovaných třídicích metod: <ol>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/01_insert_sort_color7_h264.mp4" target="_blank">Insert Sort</a>, </li>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/02_bubble_sort_color7_h264.mp4" target="_blank">Bubble Sort</a>, </li>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/03_bubble_sort_opt_color7_h264.mp4" target="_blank">Bubble Sort s optimalizacemi</a>, </li>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/04_shaker_sort_color7_h264.mp4" target="_blank">Shaker Sort</a>, </li>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/05_select_sort_color7_h264.mp4" target="_blank">Select Sort</a>, </li>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/06_shell_sort_color7_h264.mp4" target="_blank">Shell Sort</a>, </li>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/07_quick_sort_color4_h264.mp4" target="_blank">Quick Sort</a>, </li>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/08_heap_sort_color7_h264.mp4" target="_blank">Heap Sort</a>, </li>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/09_merge_sort_color7_h264.mp4" target="_blank">Merge Sort</a>. </li>
+				</ol></p>]]>
+			</description>
+			<enclosure
+				length="232726654"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_10_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_cviceni_10_videocast_h264.mp4</guid>
+			<pubDate>Mon, 19 Apr 2021 14:00:00 +0100</pubDate>
+			<itunes:duration>01:52:14</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>21</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Přednáška #11</title>
+			<itunes:title>Přednáška #11</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla jedenáctá online přednáška o délce cca. 2h. Témata přednášky: <i>Pravděpodobnostní datové typy: vázaný seznam s přeskoky (SkipList). Tabulka s rozptýlenými hesly - hašování, volba hašovací funkce, kolize. Metody řešení kolize: zřetězení, otevřené adresování a vyhledávání volné pozice v tabulce. Očekávaná složitost operací nad hašovací tabulkou</i>. </p>
+				<p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2021/bpc-ald_2021_11.pdf">stažení zde</a>. </p>
+				]]>
+			</description>
+			<enclosure
+				length="130356559"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_11_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_prednaska_11_videocast_h264.mp4</guid>
+			<pubDate>Mon, 26 Apr 2021 11:00:00 +0100</pubDate>
+			<itunes:duration>01:56:29</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>22</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Cvičení #11</title>
+			<itunes:title>Cvičení #11</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo jedenácté streamované počítačové cvičení o délce cca. 180 minut. Hlavním úkolem byl rozbor zadání úlohy pro počítačová cvičení #11 věnované implementaci ADT TSet využívající algoritmy lineárního a binárního vyhledávání. Projekt <tt>TSet_unsorted_dynamic_array</tt> je kompletně hotov a je určen pro pochopení principů amortizace složitosti pro operace <i>vložení, odebrání elementu nesetříděné množiny</i> a získání zkušeností s novým nástrojem pro testování funkčnosti množiny pomocí testplánu. V projektu <tt>TSet_sorted_dynamic_array</tt> mají studenti za úkol dokončit funkce pro: <i>vložení, odebrání a nalezení elementu množiny</i>. Studenti mají za úkol samostatně dokončit všechny úlohy tak, aby dosáhli pro zadané vstupní posloupnosti stejného (případně i lepšího) počtu operací, které požaduje zadání pro korektní implementaci každého algoritmu. </p>
+				<p>Podklady pro počítačová cvičení k programům implementujícím ADT TSet jako netříděnou i setříděnou množinu: <ul>
+				<li>Slidy s vysvětlením implementace ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2021/bpc-ald_2021_11_cviceni.pdf">stažení zde</a>. </li>
+				<li>Text zadání a online dokumentace zdrojových textů programu TSet_unsorted_dynamic_array <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/doxygen/2021/cviceni_11/TSet_unsorted_dynamic_array/index.html" target="_blank">dostupná zde</a>. </li>
+				<li>Text zadání a online dokumentace zdrojových textů programu TSet_sorted_dynamic_array <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/doxygen/2021/cviceni_11/TSet_sorted_dynamic_array/index.html" target="_blank">dostupná zde</a>. </li>
+				<li>Zdrojové texty programu ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/assignments/2021/bpc-ald_2021_cv11_adt_alg_TSet_for_students.zip" target="_blank">stažení zde</a>. </li>
+				</ul></p>]]>
+			</description>
+			<enclosure
+				length="397187392"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_11_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_cviceni_11_videocast_h264.mp4</guid>
+			<pubDate>Mon, 26 Apr 2021 14:00:00 +0100</pubDate>
+			<itunes:duration>02:38:28</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>23</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Přednáška #12</title>
+			<itunes:title>Přednáška #12</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhla závěrečná online přednáška o délce cca. 1h. Témata přednášky: <i>Shrnutí problematiky kurzu, termíny zkoušek a malé interaktivní překvapení (kahoot test dostupný až do 21.5.2021, odkaz a PIN pro zopakování testu naleznete v pdf souboru přednášky)</i>. </p>
+				<p>Slidy ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2021/bpc-ald_2021_12.pdf">stažení zde</a>. </p>
+				]]>
+			</description>
+			<enclosure
+				length="132361555"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_12_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_prednaska_12_videocast_h264.mp4</guid>
+			<pubDate>Mon, 3 May 2021 11:00:00 +0100</pubDate>
+			<itunes:duration>01:51:08</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>24</itunes:episode>
+			<itunes:season>2021</itunes:season>
+			<title>Cvičení #12</title>
+			<itunes:title>Cvičení #12</itunes:title>
+			<description>
+				<![CDATA[<p>Proběhlo poslední streamované počítačové cvičení tohoto kurzu v semestru 2020/2021 o délce cca. 180 minut. Smyslem tohoto online cvičení bylo zadání a realizace testu #2. </p>
+				<p>Podklady pro vypracování tohoto cvičení nejsou z pochopitelných důvodů volně online dostupné. </p>
+				<p>Děkuji všem kolegům i studentům za pomoc s organizací online výuky tohoto kurzu. Pokud budete mít nápady či náměty, co by bylo možné pro příště vylepšit, prosím neváhejte mě kontaktovat na email uvedený v hlavičce tohoto podcastu. Každý názor se počítá a budu za něj moc vděčen. </p>]]>
+			</description>
+			<enclosure
+				length="18279549"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_12_videocast_h264.mp4"
+			/>
+			<guid>http://www.stud.feec.vutbr.cz/~petyovsky/bpc-ald/videos/bpc-ald_cviceni_12_videocast_h264.mp4</guid>
+			<pubDate>Mon, 3 May 2021 14:00:00 +0100</pubDate>
+			<itunes:duration>00:08:14</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>1</itunes:episode>
+			<itunes:season>2022</itunes:season>
+			<title>Přednáška #1</title>
+			<itunes:title>Přednáška #1</itunes:title>
+			<description>
+				<![CDATA[<p>První přednáška v semestru 2021/2022 věnovaná tématům a pojmům: <ul><li>Organizace výuky, motivace k problematice. </li><li>Pojmy: algoritmus, časová a paměťová složitost, signatura datového typu. </li><li>Návrh API datového typu pro práci se soubory. </li><li>Datový typ: vektor, dynamická alokace paměti. </li></ul></p>
+				<p>Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p>
+				<p>Aktualizované slidy pro semestr 2021/22 jsou dostupné ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2022/bpc-ald_2022_01.pdf">stažení zde</a>.</p>
+				<p>Tabulka se srovnáním dob trvání základních strojových operací současných počítačů ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/papers/Operation_Costs_in_CPU_Clock_Cycles.pdf">stažení zde</a>.</p>
+				<p>Detailní dokument s popisem architektury pamětí současných počítačů ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/papers/What_Every_Programmer_Should_Know_About_Memory.pdf">stažení zde</a>.</p>
+				]]>
+			</description>
+			<enclosure
+				length="100486059"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_01_videocast_h264.mp4"
+			/>
+			<guid isPermaLink="false">bpc-ald_2022_prednaska_01_videocast_h264.mp4</guid>
+			<pubDate>Wed, 9 Feb 2022 09:00:00 +0100</pubDate>
+			<itunes:duration>01:41:00</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>2</itunes:episode>
+			<itunes:season>2022</itunes:season>
+			<title>Přednáška #2</title>
+			<itunes:title>Přednáška #2</itunes:title>
+			<description>
+				<![CDATA[<p>Druhá přednáška v semestru 2021/2022 věnovaná tématům a pojmům: <ul><li>Těsný odhad asymptotické složitosti algoritmu. </li><li>Pojmy: datová struktura, (kolekce / kontejner), lineární datová struktura (pole, jednosměrně vázaný seznam). </li><li>Amortizace složitosti. </li><li>Abstraktní datový typ, zápis syntaxe a sémantiky ADT. </li><li>Popis a vlastnosti ADT zásobník. </li><li>Implementace zásobníku pomocí pole i jednosměrně vázaného seznamu. </li><li>Návrhový vzor iterátor. </li></ul></p>
+				<p>Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p>
+				<p>Aktualizované slidy pro semestr 2021/22 jsou dostupné ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2022/bpc-ald_2022_02.pdf">stažení zde</a>.</p>
+				]]>
+			</description>
+			<enclosure
+				length="98027287"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_02_videocast_h264.mp4"
+			/>
+			<guid isPermaLink="false">bpc-ald_2022_prednaska_02_videocast_h264.mp4</guid>
+			<pubDate>Wed, 16 Feb 2022 09:00:00 +0100</pubDate>
+			<itunes:duration>01:41:33</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>3</itunes:episode>
+			<itunes:season>2022</itunes:season>
+			<title>Přednáška #3</title>
+			<itunes:title>Přednáška #3</itunes:title>
+			<description>
+				<![CDATA[<p>Třetí přednáška kurzu v semestru 2021/2022 věnovaná tématům a pojmům: <ul><li>Uspořádaný a neuspořádaný kontejner/kolekce. </li><li>Popis a vlastnosti ADT fronta. </li><li>Implementace fronty pomocí seznamu a kruhového pole. </li><li>Algoritmy pro ADT využívající iterátory. </li><li>Modifikace ADT fronta: oboustranná fronta, prioritní fronta. </li><li>Pojem: datový typ první kategorie. </li></ul></p>
+				<p>Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p>
+				<p>Aktualizované slidy pro semestr 2021/22 jsou dostupné ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2022/bpc-ald_2022_03.pdf">stažení zde</a>.</p>
+				]]>
+			</description>
+			<enclosure
+				length="93780754"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_03_videocast_h264.mp4"
+			/>
+			<guid isPermaLink="false">bpc-ald_2022_prednaska_03_videocast_h264.mp4</guid>
+			<pubDate>Wed, 23 Feb 2022 09:00:00 +0100</pubDate>
+			<itunes:duration>01:39:44</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>4</itunes:episode>
+			<itunes:season>2022</itunes:season>
+			<title>Přednáška #4</title>
+			<itunes:title>Přednáška #4</itunes:title>
+			<description>
+				<![CDATA[<p>Čtvrtá přednáška kurzu v semestru 2021/2022 věnovaná tématům a pojmům: <ul><li>Popis a vlastnosti ADT prioritní fronta. </li><li>Pojmy: uspořádaná a setříděná kolekce. </li><li>Nelineární datové struktury: graf, strom, halda. </li><li>Pojmy: výška stromu, vyvážený binární strom. </li><li>Iterátor pro ADT strom. </li><li>Implementace prioritní fronty pomocí haldy. </li><li>Pojmy: stabilní / nestabilní prioritní fronta. </li></ul></p>
+				<p>Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p>
+				<p>Aktualizované slidy pro semestr 2021/22 jsou dostupné ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2022/bpc-ald_2022_04.pdf">stažení zde</a>.</p>
+				]]>
+			</description>
+			<enclosure
+				length="98693771"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_04_videocast_h264.mp4"
+			/>
+			<guid isPermaLink="false">bpc-ald_2022_prednaska_04_videocast_h264.mp4</guid>
+			<pubDate>Wed, 2 Mar 2022 09:00:00 +0100</pubDate>
+			<itunes:duration>01:43:10</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>5</itunes:episode>
+			<itunes:season>2022</itunes:season>
+			<title>Přednáška #5</title>
+			<itunes:title>Přednáška #5</itunes:title>
+			<description>
+				<![CDATA[<p>Pátá přednáška kurzu v semestru 2021/2022 věnovaná tématům a pojmům: <ul><li>ADT Množina: operace, vlastnosti. </li><li>Typické aplikace pro ADT: vektor, fronta, zásobník. </li><li>Varianty zápisu matematických výrazů, vyčíslení matematických výrazů pomocí zásobníku. </li><li>Úvod do třídicích algoritmů, vlastnosti třídicích metod, pojmy: klíč pro třídění, vnější a vnitřní třídění, třídění "in situ / in-place". </li><li>Algoritmus přímého vkládání - Insert Sort, odvození časové složitosti algoritmu. </li></ul></p>
+				<p>Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p>
+				<p>Aktualizované slidy pro semestr 2021/22 jsou dostupné ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2022/bpc-ald_2022_05.pdf">stažení zde</a>.</p>
+				]]>
+			</description>
+			<enclosure
+				length="108722843"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_05_videocast_h264.mp4"
+			/>
+			<guid isPermaLink="false">bpc-ald_2022_prednaska_05_videocast_h264.mp4</guid>
+			<pubDate>Wed, 9 Mar 2022 09:00:00 +0100</pubDate>
+			<itunes:duration>01:28:11</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>6</itunes:episode>
+			<itunes:season>2022</itunes:season>
+			<title>Přednáška #6</title>
+			<itunes:title>Přednáška #6</itunes:title>
+			<description>
+				<![CDATA[<p>Šestá přednáška kurzu v semestru 2021/2022 věnovaná tématům a pojmům: <ul><li>Rozbor nejčastějších problémů, chyb a dotazů u testu #1. </li><li>Třídění přímou výměnou (Bubble Sort), modifikace algoritmu Bubble Sort, odvození složitosti algoritmu. </li><li>Třídění přímým výběrem (Select Sort), odvození složitosti algoritmu. </li><li>Pojem: přirozené algoritmy třídění. </li><li>Zhodnocení čas. složitostí a vlastností přímých třídicích metod. </li><li>Datový typ: Sortable TVector. </li></ul></p>
+				<p>Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p>
+				<p>Aktualizované slidy pro semestr 2021/22 jsou dostupné ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2022/bpc-ald_2022_06.pdf">stažení zde</a>.</p>
+				]]>
+			</description>
+			<enclosure
+				length="133059101"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_06_videocast_h264.mp4"
+			/>
+			<guid isPermaLink="false">bpc-ald_2022_prednaska_06_videocast_h264.mp4</guid>
+			<pubDate>Wed, 16 Mar 2022 09:00:00 +0100</pubDate>
+			<itunes:duration>01:34:46</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>7</itunes:episode>
+			<itunes:season>2022</itunes:season>
+			<title>Přednáška #7</title>
+			<itunes:title>Přednáška #7</itunes:title>
+			<description>
+				<![CDATA[<p>Sedmá přednáška kurzu v semestru 2021/2022 věnovaná tématům a pojmům: <ul><li>Pojmy iterace a dekompozice v programovacích jazycích. </li><li>Iterativní a rekurzivní algoritmus. </li><li>Varianty rekurzivních algoritmů: přímá a nepřímá rekurze, koncová rekurze s pomocnou funkcí, lineární a stromová rekurze. </li><li>Využití rekurze pro: výpočet Fibonacciho posloupnosti, srovnání řetězců se zástupnými symboly: ? *(Wildcard matching). </li><li>Shrnutí poznatků o využití iterace a dekompozice. </li></ul></p>
+				<p>Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p>
+				<p>Aktualizované slidy pro semestr 2021/22 jsou dostupné ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2022/bpc-ald_2022_07.pdf">stažení zde</a>.</p>
+				]]>
+			</description>
+			<enclosure
+				length="83375036"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_07_videocast_h264.mp4"
+			/>
+			<guid isPermaLink="false">bpc-ald_2022_prednaska_07_videocast_h264.mp4</guid>
+			<pubDate>Wed, 23 Mar 2022 09:00:00 +0100</pubDate>
+			<itunes:duration>01:26:35</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>8</itunes:episode>
+			<itunes:season>2022</itunes:season>
+			<title>Přednáška #8</title>
+			<itunes:title>Přednáška #8</itunes:title>
+			<description>
+				<![CDATA[<p>Osmá přednáška kurzu v semestru 2021/2022 věnovaná tématům a pojmům: <ul><li>Účinnější metody vnitřního třídění - část 1. </li><li>Shellovo třídění vkládáním s ubývajícím krokem (Shell Sort). </li><li>Rychlé třídění výměnou (Quick Sort), odvození složitosti algoritmu. </li></ul></p>
+				<p>Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p>
+				<p>Aktualizované slidy pro semestr 2021/22 jsou dostupné ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2022/bpc-ald_2022_08.pdf">stažení zde</a>.</p>
+				]]>
+			</description>
+			<enclosure
+				length="193222197"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_08_videocast_h264.mp4"
+			/>
+			<guid isPermaLink="false">bpc-ald_2022_prednaska_08_videocast_h264.mp4</guid>
+			<pubDate>Wed, 30 Mar 2022 09:00:00 +0100</pubDate>
+			<itunes:duration>01:44:03</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>9</itunes:episode>
+			<itunes:season>2022</itunes:season>
+			<title>Přednáška #9</title>
+			<itunes:title>Přednáška #9</itunes:title>
+			<description>
+				<![CDATA[<p>Devátá přednáška kurzu v semestru 2021/2022 věnovaná tématům a pojmům: <ul><li>Účinnější metody vnitřního třídění - část 2. </li><li>Třídění pomocí haldy (Heap Sort), odvození složitosti algoritmu a popis vlastností metody. </li><li>Třídění pomocí slučování (Merge Sort), odvození složitosti algoritmu a popis vlastností metody. </li><li>Shrnutí vlastností účinnějších metod vnitřního třídění. </li></ul></p>
+				<p>Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p>
+				<p>Aktualizované slidy pro semestr 2021/22 jsou dostupné ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2022/bpc-ald_2022_09.pdf">stažení zde</a>.</p>
+				]]>
+			</description>
+			<enclosure
+				length="149234134"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_09_videocast_h264.mp4"
+			/>
+			<guid isPermaLink="false">bpc-ald_2022_prednaska_09_videocast_h264.mp4</guid>
+			<pubDate>Wed, 6 Apr 2022 09:00:00 +0100</pubDate>
+			<itunes:duration>01:36:33</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>10</itunes:episode>
+			<itunes:season>2022</itunes:season>
+			<title>Přednáška #10</title>
+			<itunes:title>Přednáška #10</itunes:title>
+			<description>
+				<![CDATA[<p>Desátá přednáška kurzu v semestru 2021/2022 věnovaná tématům a pojmům: <ul><li>Vyhledávání v lineární datové struktuře. </li><li>Binární vyhledávání v poli, složitost algoritmu vyhledávání. </li><li>Binární vyhledávací stromy, určení složitosti algoritmu. </li><li>AVL strom, pravidla pro vyvážení AVL stromu, operace zajišťující opětovné vyvážení AVL stromu po přidání uzlu, určení složitosti algoritmu. </li></ul></p>
+				<p>Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p>
+				<p>Aktualizované slidy pro semestr 2021/22 jsou dostupné ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2022/bpc-ald_2022_10.pdf">stažení zde</a>.</p>
+				<p>Slibovaný dárek: demonstrační videosoubory, které vizualizují průběhy třídění všech námi realizovaných třídicích metod: <ol>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/01_insert_sort_color7_h264.mp4" target="_blank">Insert Sort</a>, </li>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/02_bubble_sort_color7_h264.mp4" target="_blank">Bubble Sort</a>, </li>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/03_bubble_sort_opt_color7_h264.mp4" target="_blank">Bubble Sort s optimalizacemi</a>, </li>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/04_shaker_sort_color7_h264.mp4" target="_blank">Shaker Sort</a>, </li>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/05_select_sort_color7_h264.mp4" target="_blank">Select Sort</a>, </li>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/06_shell_sort_color7_h264.mp4" target="_blank">Shell Sort</a>, </li>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/07_quick_sort_color4_h264.mp4" target="_blank">Quick Sort</a>, </li>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/08_heap_sort_color7_h264.mp4" target="_blank">Heap Sort</a>, </li>
+				<li><a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/sorts_animated/09_merge_sort_color7_h264.mp4" target="_blank">Merge Sort</a>. </li>
+				</ol></p>
+				]]>
+			</description>
+			<enclosure
+				length="121520918"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_10_videocast_h264.mp4"
+			/>
+			<guid isPermaLink="false">bpc-ald_2022_prednaska_10_videocast_h264.mp4</guid>
+			<pubDate>Wed, 13 Apr 2022 09:00:00 +0100</pubDate>
+			<itunes:duration>01:31:59</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>11</itunes:episode>
+			<itunes:season>2022</itunes:season>
+			<title>Přednáška #11</title>
+			<itunes:title>Přednáška #11</itunes:title>
+			<description>
+				<![CDATA[<p>Jedenáctá přednáška kurzu v semestru 2021/2022 věnovaná tématům a pojmům: <ul><li>AVL strom dokončení, operace odebrání prvku a postup zajišťující opětovné vyvážení AVL stromu po odebrání uzlu, určení složitosti všech operací. </li><li>Datová struktura B-strom, vlastnosti a použití, operace vyhledání a vložení prvku do B-stromu, odhad míry složitosti operací s B-stromem. </li><li>Zhodnocení algoritmů pro vyhledávání dat. </li></ul></p>
+				<p>Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p>
+				<p>Aktualizované slidy pro semestr 2021/22 jsou dostupné ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2022/bpc-ald_2022_11.pdf">stažení zde</a>.</p>
+				]]>
+			</description>
+			<enclosure
+				length="134432682"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_11_videocast_h264.mp4"
+			/>
+			<guid isPermaLink="false">bpc-ald_2022_prednaska_11_videocast_h264.mp4</guid>
+			<pubDate>Wed, 20 Apr 2022 09:00:00 +0100</pubDate>
+			<itunes:duration>01:44:29</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>12</itunes:episode>
+			<itunes:season>2022</itunes:season>
+			<title>Přednáška #12</title>
+			<itunes:title>Přednáška #12</itunes:title>
+			<description>
+				<![CDATA[<p>Dvanáctá přednáška kurzu v semestru 2021/2022 věnovaná tématům a pojmům: <ul><li>Pravděpodobnostní datové typy: vázaný seznam s přeskoky (SkipList). </li><li>Tabulka s rozptýlenými hesly - hašování, volba hašovací funkce, kolize. Metody řešení kolize: zřetězení, otevřené adresování a hledání volné pozice v tabulce. Očekávaná složitost operací nad hašovací tabulkou. </li></ul></p>
+				<p>Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p>
+				<p>Aktualizované slidy pro semestr 2021/22 jsou dostupné ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2022/bpc-ald_2022_12.pdf">stažení zde</a>.</p>
+				]]>
+			</description>
+			<enclosure
+				length="116442808"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_12_videocast_h264.mp4"
+			/>
+			<guid isPermaLink="false">bpc-ald_2022_prednaska_12_videocast_h264.mp4</guid>
+			<pubDate>Wed, 27 Apr 2022 09:00:00 +0100</pubDate>
+			<itunes:duration>01:32:32</itunes:duration>
+		</item>
+
+		<item>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:episode>13</itunes:episode>
+			<itunes:season>2022</itunes:season>
+			<title>Přednáška #13</title>
+			<itunes:title>Přednáška #13</itunes:title>
+			<description>
+				<![CDATA[<p>Třináctá přednáška kurzu v semestru 2021/2022 věnovaná tématům a pojmům: <ul><li>Shrnutí problematiky kurzu. </li><li>Termíny zkoušek kurzu. </li><li>Malé interaktivní překvapení (kahoot test dostupný až do 27.5.2022, odkaz a PIN pro zopakování testu naleznete v pdf souboru přednášky). </li></ul></p>
+				<p>Přestože přednáška probíhala prezenční formou, je z důvodů karanténní izolace některých studentů její záznam dostupný i online.</p>
+				<p>Aktualizované slidy pro semestr 2021/22 jsou dostupné ke <a href="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/keynotes/2022/bpc-ald_2022_13.pdf">stažení zde</a>.</p>
+				]]>
+			</description>
+			<enclosure
+				length="69379621"
+				type="video/mp4"
+				url="https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_13_videocast_h264.mp4"
+			/>
+			<guid isPermaLink="false">bpc-ald_2022_prednaska_13_videocast_h264.mp4</guid>
+			<pubDate>Wed, 4 May 2022 09:00:00 +0100</pubDate>
+			<itunes:duration>00:52:22</itunes:duration>
+		</item>
+
+	</channel>
+</rss>
