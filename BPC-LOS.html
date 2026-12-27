@@ -261,7 +261,7 @@
 
   <header>
     <h1>Videocast přednášek a cvičení (BPC-LOS)</h1>
-    <p>Ing. Petr Petyovský, Ph.D. · <a href="https://www.vut.cz" target="_blank">VUT v Brně</a> · <a href="BPC-ALD.html">Přejít na BPC-ALD →</a></p>
+    <p>Ing. Petr Petyovský, Ph.D. · <a href="https://www.vut.cz" target="_blank">VUT v Brně</a></p>
     <button class="theme-toggle" id="themeToggle" title="Přepnout tmavý/světlý režim">
       <span id="themeIcon">🌙</span>
     </button>
@@ -329,13 +329,12 @@
 
 <script>
 /* ════════════════════════════════════════════════════════════════
-   DATA LAYER — videa se načítají přímo ze serveru VUT
-   (server musí pro https://jakuslam.github.io posílat hlavičku Access-Control-Allow-Origin)
+   DATA LAYER — videa se načítají z BPC-LOS.xml ve stejné složce
    ════════════════════════════════════════════════════════════════ */
 let videa = [];
 
 async function nactiVidea() {
-  const odpoved = await fetch('https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videocast.xml');
+  const odpoved = await fetch('BPC-LOS.xml');
   if (!odpoved.ok) throw new Error(`HTTP ${odpoved.status}`);
 
   const xml = new DOMParser().parseFromString(await odpoved.text(), 'text/xml');
