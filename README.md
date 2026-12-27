@@ -22,11 +22,11 @@ Tento projekt je jednoduchá statická html stránka, která má sloužit pro le
 | `index.html` | rozcestník mezi předměty |
 | `BPC-ALD.html` | záznamy BPC-ALD |
 | `BPC-LOS.html` | záznamy BPC-LOS |
+| `BPC-ALD.xml` | seznam videí BPC-ALD |
+| `BPC-LOS.xml` | seznam videí BPC-LOS |
 
-Seznam videí se při otevření stránky načítá přímo ze serveru VUT:
-- https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videocast.xml
-- https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videocast.xml
+Každá stránka načítá seznam videí z XML souboru ve stejné složce. Formát je podcastové RSS, jeden `<item>` je jedno video.
 
-Server VUT musí pro tyto soubory posílat hlavičku `Access-Control-Allow-Origin: https://jakuslam.github.io`, jinak prohlížeč načtení zablokuje (CORS). Z jiné adresy, třeba při lokálním spuštění, se seznam nenačte.
+Pro lokální spuštění je potřeba webový server (z `file://` prohlížeč načtení XML zablokuje), např. `py -m http.server 8000` a pak http://localhost:8000.
 
 PS: Pokud máte nějaký nápad na zlepšení, neváhejte se mi ozvat.
