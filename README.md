@@ -23,9 +23,10 @@ Tento projekt je jednoduchá statická html stránka, která má sloužit pro le
 | `BPC-ALD.html` | záznamy BPC-ALD |
 | `BPC-LOS.html` | záznamy BPC-LOS |
 
-Videa jsou uložená v poli `videa` na začátku `<script>` v souboru daného předmětu. Nové video se přidá jedním řádkem ve tvaru:
-```js
-{ predmet:'bpc-ald', semestr:2022, ep:1, typ:'prednaska', nazev:'Přednáška #1', delka:'1:41:00', url:'https://…', temata:'…' },
-```
+Seznam videí se při otevření stránky načítá přímo ze serveru VUT:
+- https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videocast.xml
+- https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-los/videocast.xml
+
+Server VUT musí pro tyto soubory posílat hlavičku `Access-Control-Allow-Origin: https://jakuslam.github.io`, jinak prohlížeč načtení zablokuje (CORS). Z jiné adresy, třeba při lokálním spuštění, se seznam nenačte.
 
 PS: Pokud máte nějaký nápad na zlepšení, neváhejte se mi ozvat.
