@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="cs" data-theme="light">
 <head>
@@ -330,47 +329,51 @@
 
 <script>
 /* ════════════════════════════════════════════════════════════════
-   DATA LAYER — BPC-ALD (37 videí)
+   DATA LAYER — videa se načítají přímo ze serveru VUT
+   (server musí pro https://jakuslam.github.io posílat hlavičku Access-Control-Allow-Origin)
    ════════════════════════════════════════════════════════════════ */
-const videa = [
-  { predmet:'bpc-ald', semestr:2021, ep:1,  typ:'prednaska', nazev:'Přednáška #1',  delka:'1:35:54', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_01_videocast_h264.mp4', temata:'Algoritmus, časová a paměťová složitost, TVector, dynamická alokace paměti' },
-  { predmet:'bpc-ald', semestr:2021, ep:2,  typ:'cviceni',   nazev:'Cvičení #1',    delka:'2:47:05', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_01_videocast_h264.mp4', temata:'ADT TVector, složitost algoritmů' },
-  { predmet:'bpc-ald', semestr:2021, ep:3,  typ:'prednaska', nazev:'Přednáška #2',  delka:'1:52:04', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_02_videocast_h264.mp4', temata:'Datové struktury, zásobník, amortizace složitosti, iterátor' },
-  { predmet:'bpc-ald', semestr:2021, ep:4,  typ:'cviceni',   nazev:'Cvičení #2',    delka:'1:39:12', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_02_videocast_h264.mp4', temata:'ADT TStack, TStackIterator' },
-  { predmet:'bpc-ald', semestr:2021, ep:5,  typ:'prednaska', nazev:'Přednáška #3',  delka:'1:50:00', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_03_videocast_h264.mp4', temata:'ADT fronta, oboustranná a prioritní fronta, kruhové pole' },
-  { predmet:'bpc-ald', semestr:2021, ep:6,  typ:'cviceni',   nazev:'Cvičení #3',    delka:'1:21:10', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_03_videocast_h264.mp4', temata:'ADT TQueue_list' },
-  { predmet:'bpc-ald', semestr:2021, ep:7,  typ:'prednaska', nazev:'Přednáška #4',  delka:'1:54:31', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_04_videocast_h264.mp4', temata:'Prioritní fronta, halda, graf, strom, stabilní/nestabilní fronta' },
-  { predmet:'bpc-ald', semestr:2021, ep:8,  typ:'cviceni',   nazev:'Cvičení #4',    delka:'1:48:44', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_04_videocast_h264.mp4', temata:'ADT TQueue_array (kruhové pole)' },
-  { predmet:'bpc-ald', semestr:2021, ep:9,  typ:'prednaska', nazev:'Přednáška #5',  delka:'1:46:51', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_05_videocast_h264.mp4', temata:'ADT Množina, vyčíslení výrazů zásobníkem, Insert Sort' },
-  { predmet:'bpc-ald', semestr:2021, ep:10, typ:'cviceni',   nazev:'Cvičení #5',    delka:'0:03:37', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_05_videocast_h264.mp4', temata:'Test #1' },
-  { predmet:'bpc-ald', semestr:2021, ep:11, typ:'prednaska', nazev:'Přednáška #6',  delka:'2:00:21', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_06_videocast_h264.mp4', temata:'Bubble Sort, Select Sort, přímé třídicí metody, Sortable TVector' },
-  { predmet:'bpc-ald', semestr:2021, ep:12, typ:'cviceni',   nazev:'Cvičení #6',    delka:'2:40:25', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_06_videocast_h264.mp4', temata:'Insert Sort, Select Sort, Bubble Sort' },
-  { predmet:'bpc-ald', semestr:2021, ep:13, typ:'prednaska', nazev:'Přednáška #7',  delka:'1:53:37', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_07_videocast_h264.mp4', temata:'Rekurze, iterace, Fibonacci, Wildcard matching' },
-  { predmet:'bpc-ald', semestr:2021, ep:14, typ:'cviceni',   nazev:'Cvičení #7',    delka:'2:29:43', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_07_videocast_h264.mp4', temata:'Bubble Sort s optimalizacemi, Shaker Sort' },
-  { predmet:'bpc-ald', semestr:2021, ep:15, typ:'prednaska', nazev:'Přednáška #8',  delka:'2:06:42', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_08_videocast_h264.mp4', temata:'Shell Sort, Quick Sort, odvození složitosti' },
-  { predmet:'bpc-ald', semestr:2021, ep:16, typ:'cviceni',   nazev:'Cvičení #8',    delka:'2:48:39', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_08_videocast_h264.mp4', temata:'Fibonacci, Wildcard match — rekurzivní implementace' },
-  { predmet:'bpc-ald', semestr:2021, ep:17, typ:'prednaska', nazev:'Přednáška #9',  delka:'1:55:03', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_09_videocast_h264.mp4', temata:'Heap Sort, Merge Sort, shrnutí účinnějších metod třídění' },
-  { predmet:'bpc-ald', semestr:2021, ep:18, typ:'cviceni',   nazev:'Cvičení #9',    delka:'2:45:19', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_09_videocast_h264.mp4', temata:'Shell Sort (Hibbard), Quick Sort, TSpan, klíčové slovo restrict' },
-  { predmet:'bpc-ald', semestr:2021, ep:19, typ:'prednaska', nazev:'Přednáška #10', delka:'1:54:11', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_10_videocast_h264.mp4', temata:'Binární vyhledávání, binární vyhledávací stromy, AVL stromy' },
-  { predmet:'bpc-ald', semestr:2021, ep:20, typ:'cviceni',   nazev:'Cvičení #10',   delka:'1:52:14', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_10_videocast_h264.mp4', temata:'Heap Sort (THeap), Merge Sort (TVector, TSpan)' },
-  { predmet:'bpc-ald', semestr:2021, ep:21, typ:'prednaska', nazev:'Přednáška #11', delka:'1:56:29', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_11_videocast_h264.mp4', temata:'SkipList, hašování, hašovací funkce, řešení kolizí' },
-  { predmet:'bpc-ald', semestr:2021, ep:22, typ:'cviceni',   nazev:'Cvičení #11',   delka:'2:38:28', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_11_videocast_h264.mp4', temata:'ADT TSet — nesetříděná a setříděná množina, lineární a binární vyhledávání' },
-  { predmet:'bpc-ald', semestr:2021, ep:23, typ:'prednaska', nazev:'Přednáška #12', delka:'1:51:08', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_prednaska_12_videocast_h264.mp4', temata:'Shrnutí kurzu, termíny zkoušek, kahoot test' },
-  { predmet:'bpc-ald', semestr:2021, ep:24, typ:'cviceni',   nazev:'Cvičení #12',   delka:'0:08:14', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2021/bpc-ald_2021_cviceni_12_videocast_h264.mp4', temata:'Test #2' },
-  { predmet:'bpc-ald', semestr:2022, ep:1,  typ:'prednaska', nazev:'Přednáška #1',  delka:'1:41:00', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_01_videocast_h264.mp4', temata:'Algoritmus, složitost, signatura datového typu, TVector, dynamická alokace' },
-  { predmet:'bpc-ald', semestr:2022, ep:2,  typ:'prednaska', nazev:'Přednáška #2',  delka:'1:41:33', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_02_videocast_h264.mp4', temata:'Asymptotická složitost, zásobník, jednosměrně vázaný seznam, iterátor' },
-  { predmet:'bpc-ald', semestr:2022, ep:3,  typ:'prednaska', nazev:'Přednáška #3',  delka:'1:39:44', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_03_videocast_h264.mp4', temata:'ADT fronta, kruhové pole, oboustranná a prioritní fronta' },
-  { predmet:'bpc-ald', semestr:2022, ep:4,  typ:'prednaska', nazev:'Přednáška #4',  delka:'1:43:10', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_04_videocast_h264.mp4', temata:'Prioritní fronta, halda, vyvážený binární strom, iterátor stromu' },
-  { predmet:'bpc-ald', semestr:2022, ep:5,  typ:'prednaska', nazev:'Přednáška #5',  delka:'1:28:11', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_05_videocast_h264.mp4', temata:'ADT Množina, varianty zápisu výrazů, Insert Sort' },
-  { predmet:'bpc-ald', semestr:2022, ep:6,  typ:'prednaska', nazev:'Přednáška #6',  delka:'1:34:46', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_06_videocast_h264.mp4', temata:'Bubble Sort, Select Sort, přirozené algoritmy třídění, Sortable TVector' },
-  { predmet:'bpc-ald', semestr:2022, ep:7,  typ:'prednaska', nazev:'Přednáška #7',  delka:'1:26:35', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_07_videocast_h264.mp4', temata:'Iterace vs. rekurze, přímá/nepřímá/koncová rekurze, Fibonacci, Wildcard matching' },
-  { predmet:'bpc-ald', semestr:2022, ep:8,  typ:'prednaska', nazev:'Přednáška #8',  delka:'1:44:03', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_08_videocast_h264.mp4', temata:'Shell Sort, Quick Sort, odvození složitosti' },
-  { predmet:'bpc-ald', semestr:2022, ep:9,  typ:'prednaska', nazev:'Přednáška #9',  delka:'1:36:33', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_09_videocast_h264.mp4', temata:'Heap Sort, Merge Sort, shrnutí účinnějších metod třídění' },
-  { predmet:'bpc-ald', semestr:2022, ep:10, typ:'prednaska', nazev:'Přednáška #10', delka:'1:31:59', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_10_videocast_h264.mp4', temata:'Binární vyhledávání, BST, AVL strom — vyvažování po vložení' },
-  { predmet:'bpc-ald', semestr:2022, ep:11, typ:'prednaska', nazev:'Přednáška #11', delka:'1:44:29', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_11_videocast_h264.mp4', temata:'AVL strom — odebrání uzlu, B-strom, zhodnocení algoritmů vyhledávání' },
-  { predmet:'bpc-ald', semestr:2022, ep:12, typ:'prednaska', nazev:'Přednáška #12', delka:'1:44:29', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_12_videocast_h264.mp4', temata:'SkipList, hašování, hašovací funkce, metody řešení kolizí' },
-  { predmet:'bpc-ald', semestr:2022, ep:13, typ:'prednaska', nazev:'Přednáška #13', delka:'0:52:22', url:'https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videos/2022/bpc-ald_2022_prednaska_13_videocast_h264.mp4', temata:'Shrnutí kurzu, termíny zkoušek, kahoot test' },
-];
+let videa = [];
+
+async function nactiVidea() {
+  const odpoved = await fetch('https://www.uamt.fekt.vut.cz/~petyovsky/podcast/bpc-ald/videocast.xml');
+  if (!odpoved.ok) throw new Error(`HTTP ${odpoved.status}`);
+
+  const xml = new DOMParser().parseFromString(await odpoved.text(), 'text/xml');
+  // DOMParser při chybě nevyhazuje výjimku, ale vrátí dokument s <parsererror>
+  if (xml.querySelector('parsererror')) throw new Error('neplatné XML');
+
+  return [...xml.getElementsByTagName('item')].map(item => {
+    const text = tag => item.getElementsByTagName(tag)[0].textContent.trim();
+    const nazev = text('title');
+    return {
+      predmet: 'bpc-ald',
+      semestr: Number(text('pubDate').match(/\d{4}/)[0]), // itunes:season je u LOS jen 1 a 2
+      ep: Number(text('itunes:episode')),
+      typ: nazev.startsWith('Cvičení') ? 'cviceni' : 'prednaska',
+      nazev,
+      delka: text('itunes:duration'),
+      url: item.getElementsByTagName('enclosure')[0].getAttribute('url'),
+      temata: vytahniTemata(text('description')),
+    };
+  });
+}
+
+// Popis je HTML: témata jsou v kurzívě, jinak v seznamu hned za prvním odstavcem, jinak zbývá první odstavec
+function vytahniTemata(html) {
+  const popis = new DOMParser().parseFromString(html, 'text/html');
+  const kurziva = popis.querySelectorAll('i');
+  const vyber = popis.createRange();
+  if (kurziva.length) {
+    vyber.setStartBefore(kurziva[0]);
+    vyber.setEndAfter(kurziva[kurziva.length - 1]);
+  } else {
+    vyber.selectNodeContents(popis.querySelector('p:first-of-type + ul') || popis.querySelector('p') || popis.body);
+  }
+  return vyber.toString().replace(/\s+/g, ' ').trim();
+}
+
+// XML vrací čistý text, takže např. TVector<T> se musí před vložením do innerHTML ošetřit
+const esc = s => s.replace(/[&<>"]/g, znak => `&#${znak.charCodeAt(0)};`);
 
 /* ════════════════════════════════════════════════════════════════
    FILTER & RENDER
@@ -379,14 +382,16 @@ const videa = [
 let aktivniFiltr = 'vse';
 let hledanyText = '';
 
-const yearFilters = document.getElementById('yearFilters');
-[...new Set(videa.map(video => video.semestr))].sort((a, b) => b - a).forEach(year => {
-  const button = document.createElement('button');
-  button.className = 'filter-btn';
-  button.textContent = `Semestr ${year}`;
-  button.addEventListener('click', () => setFilter(String(year), button));
-  yearFilters.appendChild(button);
-});
+function vytvorFiltryRoku() {
+  const yearFilters = document.getElementById('yearFilters');
+  [...new Set(videa.map(video => video.semestr))].sort((a, b) => b - a).forEach(year => {
+    const button = document.createElement('button');
+    button.className = 'filter-btn';
+    button.textContent = `Semestr ${year}`;
+    button.addEventListener('click', () => setFilter(String(year), button));
+    yearFilters.appendChild(button);
+  });
+}
 
 document.getElementById('videoSearch').addEventListener('input', event => {
   hledanyText = event.target.value.trim().toLocaleLowerCase('cs-CZ').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -437,6 +442,7 @@ function vykreslit() {
     grid.className = 'grid';
 
     seznam.forEach(v => {
+      const pdf = v.url.endsWith('.pdf'); // přednášky bez záznamu mají jen slidy
       const karta = document.createElement('div');
       karta.className = 'card';
       karta.innerHTML = `
@@ -444,10 +450,10 @@ function vykreslit() {
           <span class="badge ${v.typ==='prednaska'?'badge-lecture':'badge-exercise'}">${v.typ==='prednaska'?'Přednáška':'Cvičení'}</span>
           <span class="ep-num">${v.predmet.toUpperCase()} (${v.semestr})</span>
         </div>
-        <div class="card-title">${v.nazev}</div>
-        <div class="card-meta">⏱ ${v.delka}</div>
-        <div class="card-topics">${v.temata}</div>
-        <button class="watch-btn" data-url="${v.url}" data-title="${v.nazev} (${v.predmet.toUpperCase()})">Přehrát video</button>
+        <div class="card-title">${esc(v.nazev)}</div>
+        <div class="card-meta">${pdf ? 'Bez záznamu, jen slidy' : `⏱ ${esc(v.delka)}`}</div>
+        <div class="card-topics">${esc(v.temata)}</div>
+        <button class="watch-btn" data-url="${esc(v.url)}" data-title="${esc(v.nazev)} (${v.predmet.toUpperCase()})">${pdf ? 'Otevřít slidy (PDF)' : 'Přehrát video'}</button>
       `;
       grid.appendChild(karta);
     });
@@ -455,11 +461,21 @@ function vykreslit() {
   });
 
   document.querySelectorAll('.watch-btn').forEach(btn => {
-    btn.addEventListener('click', () => playVideo(btn.dataset.url, btn.dataset.title));
+    btn.addEventListener('click', () => {
+      if (btn.dataset.url.endsWith('.pdf')) window.open(btn.dataset.url, '_blank', 'noopener');
+      else playVideo(btn.dataset.url, btn.dataset.title);
+    });
   });
 }
 
-vykreslit();
+nactiVidea().then(data => {
+  videa = data;
+  vytvorFiltryRoku();
+  vykreslit();
+}).catch(chyba => {
+  console.error(chyba);
+  document.getElementById('obsah').innerHTML = '<p role="alert" style="color:var(--text-muted);font-size:14px;">Seznam videí se nepodařilo načíst. Zkuste stránku obnovit.</p>';
+});
 
 /* ════════════════════════════════════════════════════════════════
    VIDEO PLAYER CONTROLS
